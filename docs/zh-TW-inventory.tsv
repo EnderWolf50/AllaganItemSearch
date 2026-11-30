@@ -43,8 +43,8 @@ cdde5fe4bc	AllaganItemSearch/Filters/UintChoiceFilter.cs	59	preserve	-	1.0
 7e4bde899e	AllaganItemSearch/ItemRenderers/ItemAchievementSourceRenderer.cs	16	preserve	-	Achievements	Achievements=成就#Addon:3350:0;Achievements=成就報酬裝備#Addon:4636:0		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 4711b16a0c	AllaganItemSearch/ItemRenderers/ItemAchievementSourceRenderer.cs	17	translate	P1	Can the item be earned via an achievement?	Achievements=成就#Addon:3350:0	此道具能否透過成就取得？	
 811852e8f3	AllaganItemSearch/ItemRenderers/ItemAchievementSourceRenderer.cs	24	preserve	-	{0} ({1})			
-36ed07dac5	AllaganItemSearch/ItemRenderers/ItemAirshipDropSourceRenderer.cs	16	translate	P1	Airship Exploration		飛空艇探索	glossary: airship exploration=飛空艇探索
-2ff164a3bd	AllaganItemSearch/ItemRenderers/ItemAirshipDropSourceRenderer.cs	18	translate	P1	Can the item be earned from a airship exploration route?		此道具能否從飛空艇探索航線取得？	glossary: airship exploration=飛空艇探索
+36ed07dac5	AllaganItemSearch/ItemRenderers/ItemAirshipDropSourceRenderer.cs	16	translate	P1	Airship Exploration	airship=飛空艇#glossary	飛空艇探索	glossary: airship exploration=飛空艇探索
+2ff164a3bd	AllaganItemSearch/ItemRenderers/ItemAirshipDropSourceRenderer.cs	18	translate	P1	Can the item be earned from a airship exploration route?	airship=飛空艇#glossary	此道具能否從飛空艇探索航線取得？	glossary: airship exploration=飛空艇探索
 071247edad	AllaganItemSearch/ItemRenderers/ItemAirshipDropSourceRenderer.cs	26	preserve	-	{0}			
 8812f9a57b	AllaganItemSearch/ItemRenderers/ItemAirshipDropSourceRenderer.cs	34	preserve	-	{0}			
 3046e479fc	AllaganItemSearch/ItemRenderers/ItemAquariumUseRenderer.cs	14	translate	P1	Aquarium	Aquarium Breeding=水族箱#Addon:14379:0	水族箱	
@@ -173,9 +173,9 @@ a3ef7cfa65	AllaganItemSearch/ItemRenderers/ItemCustomDeliverySourceRenderer.cs	2
 a7a8e67695	AllaganItemSearch/ItemRenderers/ItemCustomDeliverySourceRenderer.cs	31	preserve	-	Collectability (High): 	Collectability=收藏價值#Addon:1056:0;Collectability=所需收藏價值#Addon:12753:0		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 18265ad986	AllaganItemSearch/ItemRenderers/ItemCustomDeliverySourceRenderer.cs	35	preserve	-	Unknown Npc	NPC=NPC#glossary		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 0a69e6efbc	AllaganItemSearch/ItemRenderers/ItemCustomDeliverySourceRenderer.cs	48	preserve	-				
-988fbfb72e	AllaganItemSearch/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	19	translate	P1	Dungeon Boss Chest	!Chest=儲物櫃#Addon:776:0;Dungeon=迷宮#PlaceName:1243:0;Treasure Coffer=寶箱#Addon:395:0	迷宮頭目寶箱	glossary: boss=頭目
+988fbfb72e	AllaganItemSearch/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	19	translate	P1	Dungeon Boss Chest	!Chest=儲物櫃#Addon:776:0;Dungeon=迷宮#PlaceName:1243:0;Treasure Coffer=寶箱#Addon:395:0;boss=頭目#glossary	迷宮頭目寶箱	glossary: boss=頭目
 114e2ff28c	AllaganItemSearch/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	20	preserve	-	Dungeon Boss Chests			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
-7fc6360565	AllaganItemSearch/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	21	translate	P1	Can the item appear in a dungeon boss chest?	Dungeon=迷宮#PlaceName:1243:0;Treasure Coffer=寶箱#Addon:395:0	此道具能否出現在迷宮頭目寶箱中？	glossary: boss=頭目
+7fc6360565	AllaganItemSearch/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	21	translate	P1	Can the item appear in a dungeon boss chest?	Dungeon=迷宮#PlaceName:1243:0;Treasure Coffer=寶箱#Addon:395:0;boss=頭目#glossary	此道具能否出現在迷宮頭目寶箱中？	glossary: boss=頭目
 4fc995cd84	AllaganItemSearch/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	28	preserve	-	Dungeon: 			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 e297e538e7	AllaganItemSearch/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	31	preserve	-	 (Boss 			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 cfba112fb7	AllaganItemSearch/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	31	preserve	-	)			
@@ -183,9 +183,9 @@ c51ce4351f	AllaganItemSearch/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs
 aaf554282f	AllaganItemSearch/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	48	preserve	-	Dungeon: 			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 6b368d47cd	AllaganItemSearch/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	53	preserve	-	 (Boss 			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 ea7c997f93	AllaganItemSearch/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	53	preserve	-	)			
-6cf741834e	AllaganItemSearch/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	19	translate	P1	Dungeon Boss Drop	Dungeon=迷宮#PlaceName:1243:0	迷宮頭目掉落	glossary: boss=頭目
+6cf741834e	AllaganItemSearch/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	19	translate	P1	Dungeon Boss Drop	Dungeon=迷宮#PlaceName:1243:0;boss=頭目#glossary	迷宮頭目掉落	glossary: boss=頭目
 ff6c13f1e8	AllaganItemSearch/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	20	preserve	-	Dungeon Boss Drops			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
-864d0dc585	AllaganItemSearch/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	21	translate	P1	Can the item be drop from a dungeon boss?	Dungeon=迷宮#PlaceName:1243:0	此道具能否由迷宮頭目掉落？	glossary: boss=頭目
+864d0dc585	AllaganItemSearch/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	21	translate	P1	Can the item be drop from a dungeon boss?	Dungeon=迷宮#PlaceName:1243:0;boss=頭目#glossary	此道具能否由迷宮頭目掉落？	glossary: boss=頭目
 02049f7433	AllaganItemSearch/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	28	preserve	-	Dungeon: 			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 5dec57295a	AllaganItemSearch/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	31	preserve	-	 (Boss 			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 179ed72891	AllaganItemSearch/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	31	preserve	-	)			
@@ -301,7 +301,7 @@ d291dfa0bd	AllaganItemSearch/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	40	
 d21af408d7	AllaganItemSearch/ItemRenderers/ItemGardeningCrossbreedSourceRenderer.cs	26	preserve	-	{0} + {1}			
 541eaa5ebd	AllaganItemSearch/ItemRenderers/ItemGardeningCrossbreedSourceRenderer.cs	32	preserve	-	{0} - {1} + {2}			
 f39cbdf0d1	AllaganItemSearch/ItemRenderers/ItemGardeningCrossbreedSourceUseRenderer.cs	6	translate	P1	Gardening Crossbreed Seed	!Gardening=播種#Addon:6410:0;Seed=種子#Addon:6412:0	園藝雜交種子	glossary: crossbreed=雜交; glossary: gardening=園藝
-f365bce6a8	AllaganItemSearch/ItemRenderers/ItemGardeningCrossbreedSourceUseRenderer.cs	7	translate	P1	Is this item part of a crossbreed when gardening?		此道具是否為園藝雜交的一部分？	glossary: crossbreed=雜交; glossary: gardening=園藝
+f365bce6a8	AllaganItemSearch/ItemRenderers/ItemGardeningCrossbreedSourceUseRenderer.cs	7	translate	P1	Is this item part of a crossbreed when gardening?	gardening=園藝#glossary	此道具是否為園藝雜交的一部分？	glossary: crossbreed=雜交; glossary: gardening=園藝
 5d73d9361a	AllaganItemSearch/ItemRenderers/ItemGatheringLeveSourceRenderer.cs	43	translate	P1	Gathering Leve	!Gathering=採集特性#Addon:276:0;!Gathering=獲得力#Addon:277:0;!Gathering=採集資訊#Addon:1922:0;!Gathering=大地使者#Addon:13234:0;!Gathering=開拓採集#Addon:15391:0;fieldcraft levequests=採集理符任務#Achievement:601:0	採集理符任務	
 36a543108b	AllaganItemSearch/ItemRenderers/ItemGatheringLeveSourceRenderer.cs	45	preserve	-	Gathering Leves	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Leves=理符任務#Addon:8337:0		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 a528ec8a44	AllaganItemSearch/ItemRenderers/ItemGatheringLeveSourceRenderer.cs	47	translate	P1	Is this item obtained from a gathering leve?	fieldcraft levequests=採集理符任務#Achievement:601:0	此道具能否從採集理符任務取得？	
@@ -316,37 +316,37 @@ a89c1bd5a2	AllaganItemSearch/ItemRenderers/ItemGatheringLeveSourceRenderer.cs	72
 6e78c3ff31	AllaganItemSearch/ItemRenderers/ItemGatheringLeveSourceRenderer.cs	72	preserve	-	%			
 2e45bfc7d3	AllaganItemSearch/ItemRenderers/ItemGatheringLeveSourceRenderer.cs	89	preserve	-	{0} x {1}			
 d91cbd5044	AllaganItemSearch/ItemRenderers/ItemGatheringLeveSourceRenderer.cs	94	internal-id	-	hq			image name
-a83617542f	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	20	translate	P1	Can the item be gathered from a regular mining node?	No=否#Addon:577:0	此道具能否從一般的採掘採集點採集？	glossary: node=採集點
+a83617542f	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	20	translate	P1	Can the item be gathered from a regular mining node?	No=否#Addon:577:0;node=採集點#glossary	此道具能否從一般的採掘採集點採集？	glossary: node=採集點
 bfc9036db8	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	25	translate	P1	Mining	Mining=採掘#Addon:4844:0	採掘	
-ec630e2343	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	31	translate	P1	Can the item be gathered from a regular quarrying node?	No=否#Addon:577:0	此道具能否從一般的碎石採集點採集？	glossary: node=採集點
+ec630e2343	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	31	translate	P1	Can the item be gathered from a regular quarrying node?	No=否#Addon:577:0;node=採集點#glossary	此道具能否從一般的碎石採集點採集？	glossary: node=採集點
 7f16c40047	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	36	translate	P1	Quarrying	Quarrying=碎石#Addon:4846:0	碎石	
-1d15b4cd17	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	42	translate	P1	Can the item be gathered from a regular logging node?	No=否#Addon:577:0	此道具能否從一般的採伐採集點採集？	glossary: node=採集點
+1d15b4cd17	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	42	translate	P1	Can the item be gathered from a regular logging node?	No=否#Addon:577:0;node=採集點#glossary	此道具能否從一般的採伐採集點採集？	glossary: node=採集點
 7b30c85327	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	47	translate	P1	Logging	Logging=採伐#Addon:4842:0	採伐	
-ebf887cc3a	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	53	translate	P1	Can the item be gathered from a regular harvesting node?	No=否#Addon:577:0	此道具能否從一般的割草採集點採集？	glossary: node=採集點
+ebf887cc3a	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	53	translate	P1	Can the item be gathered from a regular harvesting node?	No=否#Addon:577:0;node=採集點#glossary	此道具能否從一般的割草採集點採集？	glossary: node=採集點
 c149716f38	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	59	translate	P1	Harvesting	Harvesting=割草#Addon:4840:0	割草	
-e7edccd495	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	65	translate	P1	Can the item be gathered from a hidden mining node?	Hidden=隱藏資源#Addon:627:0;No=否#Addon:577:0	此道具能否從採掘的隱藏資源採集？	
+e7edccd495	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	65	translate	P1	Can the item be gathered from a hidden mining node?	Hidden=隱藏資源#Addon:627:0;No=否#Addon:577:0;!node=採集點#glossary	此道具能否從採掘的隱藏資源採集？	
 095ace436a	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	71	translate	P1	Mining (Hidden)	Mining=採掘#Addon:4844:0;Hidden=隱藏資源#Addon:627:0	採掘（隱藏資源）	
-7e70acc88a	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	77	translate	P1	Can the item be gathered from a hidden quarrying node?	Hidden=隱藏資源#Addon:627:0;No=否#Addon:577:0	此道具能否從碎石的隱藏資源採集？	
+7e70acc88a	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	77	translate	P1	Can the item be gathered from a hidden quarrying node?	Hidden=隱藏資源#Addon:627:0;No=否#Addon:577:0;!node=採集點#glossary	此道具能否從碎石的隱藏資源採集？	
 4ee6e51b53	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	83	translate	P1	Quarrying (Hidden)	Quarrying=碎石#Addon:4846:0;Hidden=隱藏資源#Addon:627:0	碎石（隱藏資源）	
-dbb473caa5	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	89	translate	P1	Can the item be gathered from a hidden logging node?	Hidden=隱藏資源#Addon:627:0;No=否#Addon:577:0	此道具能否從採伐的隱藏資源採集？	
+dbb473caa5	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	89	translate	P1	Can the item be gathered from a hidden logging node?	Hidden=隱藏資源#Addon:627:0;No=否#Addon:577:0;!node=採集點#glossary	此道具能否從採伐的隱藏資源採集？	
 58e67c40b0	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	95	translate	P1	Logging (Hidden)	Logging=採伐#Addon:4842:0;Hidden=隱藏資源#Addon:627:0	採伐（隱藏資源）	
-8aa3e9cbe7	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	101	translate	P1	Can the item be gathered from a hidden harvesting node?	Hidden=隱藏資源#Addon:627:0;No=否#Addon:577:0	此道具能否從割草的隱藏資源採集？	
+8aa3e9cbe7	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	101	translate	P1	Can the item be gathered from a hidden harvesting node?	Hidden=隱藏資源#Addon:627:0;No=否#Addon:577:0;!node=採集點#glossary	此道具能否從割草的隱藏資源採集？	
 e073943bea	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	107	translate	P1	Harvesting (Hidden)	Harvesting=割草#Addon:4840:0;Hidden=隱藏資源#Addon:627:0	割草（隱藏資源）	
-17e242922c	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	113	translate	P1	Can the item be gathered from a timed mining node?	No=否#Addon:577:0	此道具能否從限時的採掘採集點採集？	glossary: timed node=限時採集點
+17e242922c	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	113	translate	P1	Can the item be gathered from a timed mining node?	No=否#Addon:577:0;node=採集點#glossary	此道具能否從限時的採掘採集點採集？	glossary: timed node=限時採集點
 724f10eaa4	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	119	translate	P1	Mining (Timed)	Mining=採掘#Addon:4844:0	採掘（限時）	glossary: timed node=限時採集點
-bb358ea01f	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	125	translate	P1	Can the item be gathered from a timed quarrying node?	No=否#Addon:577:0	此道具能否從限時的碎石採集點採集？	glossary: timed node=限時採集點
+bb358ea01f	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	125	translate	P1	Can the item be gathered from a timed quarrying node?	No=否#Addon:577:0;node=採集點#glossary	此道具能否從限時的碎石採集點採集？	glossary: timed node=限時採集點
 4c55b91bca	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	131	translate	P1	Quarrying (Timed)	Quarrying=碎石#Addon:4846:0	碎石（限時）	glossary: timed node=限時採集點
-f9a71f5c6d	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	137	translate	P1	Can the item be gathered from a timed logging node?	No=否#Addon:577:0	此道具能否從限時的採伐採集點採集？	glossary: timed node=限時採集點
+f9a71f5c6d	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	137	translate	P1	Can the item be gathered from a timed logging node?	No=否#Addon:577:0;node=採集點#glossary	此道具能否從限時的採伐採集點採集？	glossary: timed node=限時採集點
 46ab5c8014	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	143	translate	P1	Logging (Timed)	Logging=採伐#Addon:4842:0	採伐（限時）	glossary: timed node=限時採集點
-fac9bc45a4	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	149	translate	P1	Can the item be gathered from a timed harvesting node?	No=否#Addon:577:0	此道具能否從限時的割草採集點採集？	glossary: timed node=限時採集點
+fac9bc45a4	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	149	translate	P1	Can the item be gathered from a timed harvesting node?	No=否#Addon:577:0;node=採集點#glossary	此道具能否從限時的割草採集點採集？	glossary: timed node=限時採集點
 5ea525a2a7	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	155	translate	P1	Harvesting (Timed)	Harvesting=割草#Addon:4840:0	割草（限時）	glossary: timed node=限時採集點
-d17871be05	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	161	translate	P1	Can the item be gathered from a ephemeral mining node?	No=否#Addon:577:0	此道具能否從短暫的採掘採集點採集？	glossary: ephemeral node=短暫採集點
+d17871be05	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	161	translate	P1	Can the item be gathered from a ephemeral mining node?	No=否#Addon:577:0;node=採集點#glossary	此道具能否從短暫的採掘採集點採集？	glossary: ephemeral node=短暫採集點
 824f49fcf2	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	167	translate	P1	Mining (Ephemeral)	Mining=採掘#Addon:4844:0	採掘（短暫）	glossary: ephemeral node=短暫採集點
-22f46ea91c	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	173	translate	P1	Can the item be gathered from a ephemeral quarrying node?	No=否#Addon:577:0	此道具能否從短暫的碎石採集點採集？	glossary: ephemeral node=短暫採集點
+22f46ea91c	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	173	translate	P1	Can the item be gathered from a ephemeral quarrying node?	No=否#Addon:577:0;node=採集點#glossary	此道具能否從短暫的碎石採集點採集？	glossary: ephemeral node=短暫採集點
 072c551abb	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	178	translate	P1	Quarrying (Ephemeral)	Quarrying=碎石#Addon:4846:0	碎石（短暫）	glossary: ephemeral node=短暫採集點
-f1f196512d	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	184	translate	P1	Can the item be gathered from a ephemeral logging node?	No=否#Addon:577:0	此道具能否從短暫的採伐採集點採集？	glossary: ephemeral node=短暫採集點
+f1f196512d	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	184	translate	P1	Can the item be gathered from a ephemeral logging node?	No=否#Addon:577:0;node=採集點#glossary	此道具能否從短暫的採伐採集點採集？	glossary: ephemeral node=短暫採集點
 d45cc3604b	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	189	translate	P1	Logging (Ephemeral)	Logging=採伐#Addon:4842:0	採伐（短暫）	glossary: ephemeral node=短暫採集點
-f204135cd4	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	195	translate	P1	Can the item be gathered from a ephemeral harvesting node?	No=否#Addon:577:0	此道具能否從短暫的割草採集點採集？	glossary: ephemeral node=短暫採集點
+f204135cd4	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	195	translate	P1	Can the item be gathered from a ephemeral harvesting node?	No=否#Addon:577:0;node=採集點#glossary	此道具能否從短暫的割草採集點採集？	glossary: ephemeral node=短暫採集點
 b173450d28	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	201	translate	P1	Harvesting (Ephemeral)	Harvesting=割草#Addon:4840:0	割草（短暫）	glossary: ephemeral node=短暫採集點
 c68b6aa413	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	229	preserve	-	Level:			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 1fe9d033c0	AllaganItemSearch/ItemRenderers/ItemGatheringSourceRenderer.cs	229	preserve	-	N/A			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
@@ -496,7 +496,7 @@ ffc9649953	AllaganItemSearch/ItemRenderers/ItemSubmarineDropSourceRenderer.cs	34
 0049b5e4bc	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	43	translate	P1	Loot	Loot=戰利品#Addon:1140:0	戰利品	
 be36ed8914	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	44	translate	P1	Can the item be obtained from another item(normally a chest/material container/coffer)?	Treasure Coffer=寶箱#Addon:395:0;No=否#Addon:577:0	此道具能否從其他道具取得（通常為箱子／素材容器／寶箱）？	
 c2874bf7e2	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	53	translate	P1	Gardening	!Gardening=播種#Addon:6410:0	園藝	glossary: gardening=園藝
-be6d3f1d9c	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	54	translate	P1	Can the item be grown via gardening?		此道具能否透過園藝種植？	glossary: gardening=園藝
+be6d3f1d9c	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	54	translate	P1	Can the item be grown via gardening?	gardening=園藝#glossary	此道具能否透過園藝種植？	glossary: gardening=園藝
 7d33c3cb54	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	62	translate	P1	Desynthesis	Desynthesis=分解#GeneralAction:5:0	分解	
 b26aea7f22	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	63	translate	P1	Can the item be desynthesized?		此道具能否分解？	
 e5ddaffc7e	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	72	translate	P1	Reduction	Aetherial Reduction=精選#GeneralAction:21:0	精選	
@@ -504,7 +504,7 @@ e5ddaffc7e	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	72	tr
 a4d72a686b	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	82	translate	P1	Loot	Loot=戰利品#Addon:1140:0	戰利品	
 ce71fa15dc	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	83	translate	P1	Does this item contain other items?		此道具是否包含其他道具？	
 864ff87905	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	92	translate	P1	Gardening	!Gardening=播種#Addon:6410:0	園藝	glossary: gardening=園藝
-a7a5a3a5f0	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	93	translate	P1	Can the item be used for gardening?		此道具能否用於園藝？	glossary: gardening=園藝
+a7a5a3a5f0	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	93	translate	P1	Can the item be used for gardening?	gardening=園藝#glossary	此道具能否用於園藝？	glossary: gardening=園藝
 50cbcc0524	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	102	translate	P1	Card Pack	!Card=幻卡名稱#Addon:9512:0	幻卡包	glossary: card pack=幻卡包
 d00df91ce9	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	103	translate	P1	Can the item be obtained from a card pack?		此道具能否從幻卡包取得？	glossary: card pack=幻卡包
 d53136cb63	AllaganItemSearch/ItemRenderers/ItemSupplementSourceRenderer.cs	112	translate	P1	Card Pack	!Card=幻卡名稱#Addon:9512:0	幻卡包	glossary: card pack=幻卡包
@@ -772,7 +772,7 @@ a2fdcb37ef	AllaganItemSearch/Windows/MainWindow.cs	492	internal-id	-	TabBar
 22c84e233b	AllaganItemSearch/Windows/MainWindow.cs	527	translate	P1	Search	Search=搜尋#Addon:1942:0	搜尋	
 32e2e3942d	AllaganItemSearch/Windows/MainWindow.cs	584	translate	P1	Clear		清除	
 63cd686d19	AllaganItemSearch/Windows/MainWindow.cs	611	translate	P1	Unpin		取消釘選	
-0b47d714b8	AllaganItemSearch/Windows/MainWindow.cs	611	translate	P1	Pin		釘選	glossary: pin=釘選
+0b47d714b8	AllaganItemSearch/Windows/MainWindow.cs	611	translate	P1	Pin	pin=釘選#glossary	釘選	glossary: pin=釘選
 d6f100ceca	AllaganItemSearch/Windows/MainWindow.cs	642	translate	P1	When searching the following operators can be used to compare: 	Search=搜尋#Addon:1942:0	搜尋時可使用下列運算子進行比較：	
 49e65406fd	AllaganItemSearch/Windows/MainWindow.cs	643	preserve	-				
 49205705e1	AllaganItemSearch/Windows/MainWindow.cs	644	translate	P1	=, for exact comparisons		=，完全相符比較	

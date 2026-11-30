@@ -111,7 +111,7 @@ b89fa48cab	AllaganItemSearch/ItemRenderers/ItemCollectablesShopSourceRenderer.cs
 5f3b7b1798	AllaganItemSearch/ItemRenderers/ItemCollectablesShopSourceRenderer.cs	84	preserve	-	(			
 ea7f9bd332	AllaganItemSearch/ItemRenderers/ItemCollectablesShopSourceRenderer.cs	84	preserve	-	)			
 306aea17f6	AllaganItemSearch/ItemRenderers/ItemCompanyCraftDraftSourceRenderer.cs	26	translate	P1	Company Craft Prototype	Company=公會#Addon:297:0;!Craft=開始製作#Addon:14304:0	公會製作原型	glossary: company craft prototype=公會製作原型; glossary: company craft=公會製作
-b68656db38	AllaganItemSearch/ItemRenderers/ItemCompanyCraftDraftSourceRenderer.cs	28	translate	P1	Is this item used in the creation of a company craft prototype?		此道具是否用於製作公會製作原型？	glossary: company craft prototype=公會製作原型; glossary: company craft=公會製作
+b68656db38	AllaganItemSearch/ItemRenderers/ItemCompanyCraftDraftSourceRenderer.cs	28	translate	P1	Is this item used in the creation of a company craft prototype?		此道具是否用於製作公會工坊的原型？	glossary: company craft prototype=公會製作原型; glossary: company craft=公會製作
 ee0cfcd7ef	AllaganItemSearch/ItemRenderers/ItemCompanyCraftDraftSourceRenderer.cs	35	preserve	-	Name: {0}			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 1c1d6b676b	AllaganItemSearch/ItemRenderers/ItemCompanyCraftDraftSourceRenderer.cs	36	preserve	-	Ingredients:			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 d0812df737	AllaganItemSearch/ItemRenderers/ItemCompanyCraftDraftSourceRenderer.cs	50	preserve	-	{0} x {1}			
@@ -259,8 +259,8 @@ aa64c06301	AllaganItemSearch/ItemRenderers/ItemFieldOpCofferSourceRenderer.cs	79
 9a90fb9b99	AllaganItemSearch/ItemRenderers/ItemFieldOpCofferSourceRenderer.cs	105	translate	P1	Does this item drop from a occult crescent treasure coffer?	Occult Crescent=蜃景幻界新月島#ContentType:38:0;Treasure Coffer=寶箱#Addon:395:0	此道具是否會從蜃景幻界新月島的寶箱掉落？	
 341670ca9c	AllaganItemSearch/ItemRenderers/ItemFieldOpCofferSourceRenderer.cs	117	translate	P1	Occult Crescent (Pot)	Occult Crescent=蜃景幻界新月島#ContentType:38:0	蜃景幻界新月島（壺）	glossary: pot=壺
 3f5cf29ca2	AllaganItemSearch/ItemRenderers/ItemFieldOpCofferSourceRenderer.cs	118	translate	P1	Does this item drop from a occult crescent pot?	Occult Crescent=蜃景幻界新月島#ContentType:38:0	此道具是否會從蜃景幻界新月島的壺掉落？	glossary: pot=壺
-e895f308d8	AllaganItemSearch/ItemRenderers/ItemFieldOpCofferSourceRenderer.cs	130	translate	P1	Occult Crescent (Golden Coffer)	Occult Crescent=蜃景幻界新月島#ContentType:38:0;Coffer=寶箱#Addon:13562:0	蜃景幻界新月島（金寶箱）	glossary: golden coffer=金寶箱
-765c777e0e	AllaganItemSearch/ItemRenderers/ItemFieldOpCofferSourceRenderer.cs	131	translate	P1	Does this item drop from a occult crescent golden coffer?	Occult Crescent=蜃景幻界新月島#ContentType:38:0	此道具是否會從蜃景幻界新月島的金寶箱掉落？	glossary: golden coffer=金寶箱
+e895f308d8	AllaganItemSearch/ItemRenderers/ItemFieldOpCofferSourceRenderer.cs	130	translate	P1	Occult Crescent (Golden Coffer)	Occult Crescent=蜃景幻界新月島#ContentType:38:0;Coffer=寶箱#Addon:13562:0	蜃景幻界新月島（黃金財寶箱）	glossary: golden coffer=金寶箱
+765c777e0e	AllaganItemSearch/ItemRenderers/ItemFieldOpCofferSourceRenderer.cs	131	translate	P1	Does this item drop from a occult crescent golden coffer?	Occult Crescent=蜃景幻界新月島#ContentType:38:0	此道具是否會從蜃景幻界新月島的黃金財寶箱掉落？	glossary: golden coffer=金寶箱
 38e787b88f	AllaganItemSearch/ItemRenderers/ItemFishingSourceRenderer.cs	26	translate	P1	Can the item be gathered via fishing?		此道具能否透過釣魚取得？	
 cf2abebe7e	AllaganItemSearch/ItemRenderers/ItemFishingSourceRenderer.cs	27	translate	P1	Fishing	Fishing=釣魚#ContentType:34:0	釣魚	
 38f5b95964	AllaganItemSearch/ItemRenderers/ItemFishingSourceRenderer.cs	40	preserve	-	Level:			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
@@ -274,7 +274,7 @@ f2e99e1240	AllaganItemSearch/ItemRenderers/ItemFurnitureSourceRenderer.cs	16	tra
 7b4b3a9b4a	AllaganItemSearch/ItemRenderers/ItemFurnitureSourceRenderer.cs	23	preserve	-	Category: {0}	Category=種類#Addon:612:0;Category=索引#Addon:5490:0;Category=全部條目#Addon:5495:0;Category=範圍#Addon:6624:0;Category=分類#Addon:9075:0;Category=主分類#Addon:13502:0;Category=類別#Addon:14644:0;Category=海島產品分類#Addon:15167:0		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 ac983e270c	AllaganItemSearch/ItemRenderers/ItemFurnitureSourceRenderer.cs	24	preserve	-	Patch Added: {0}			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 2be0bea4de	AllaganItemSearch/ItemRenderers/ItemGCExpertDeliverySourceRenderer.cs	14	translate	P1	Grand Company Expert Delivery	Grand Company=軍隊#Addon:337:0;Expert Delivery=籌備稀有品#Addon:4574:0	軍隊籌備稀有品	
-39b6f5961c	AllaganItemSearch/ItemRenderers/ItemGCExpertDeliverySourceRenderer.cs	15	translate	P1	Can the item be handed in for 'Expert Delivery' at your grand company?	Expert Delivery=籌備稀有品#Addon:4574:0;Grand Company=軍隊#Addon:337:0	此道具能否在你所屬的軍隊交付「籌備稀有品」？	
+39b6f5961c	AllaganItemSearch/ItemRenderers/ItemGCExpertDeliverySourceRenderer.cs	15	translate	P1	Can the item be handed in for 'Expert Delivery' at your grand company?	Expert Delivery=籌備稀有品#Addon:4574:0;Grand Company=軍隊#Addon:337:0	此道具能否在所屬軍隊的「籌備稀有品」中遞交？	
 73d632487b	AllaganItemSearch/ItemRenderers/ItemGCExpertDeliverySourceRenderer.cs	22	preserve	-	Seals rewarded: 	Seals=軍票#Addon:3284:0;Seals=軍票報酬#Addon:4579:0		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 78de8ce846	AllaganItemSearch/ItemRenderers/ItemGCExpertDeliverySourceRenderer.cs	27	preserve	-				
 ceca4772c1	AllaganItemSearch/ItemRenderers/ItemGCShopSourceRenderer.cs	30	translate	P1	Can the item be spent at a grand company shop?	Grand Company=軍隊#Addon:337:0	此道具能否在軍隊商店使用？	
@@ -289,7 +289,7 @@ da62aeda6f	AllaganItemSearch/ItemRenderers/ItemGCShopSourceRenderer.cs	107	prese
 53fe281a97	AllaganItemSearch/ItemRenderers/ItemGCShopSourceRenderer.cs	127	preserve	-	(			
 042c937e7d	AllaganItemSearch/ItemRenderers/ItemGCShopSourceRenderer.cs	127	preserve	-	)			
 8cb837ccb1	AllaganItemSearch/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	14	translate	P1	Grand Company Supply & Provisioning	Grand Company=軍隊#Addon:337:0;Supply=籌備軍需品#Addon:4572:0;Provisioning=籌備補給品#Addon:4573:0;Supply Missions=籌備軍需品#Addon:4595:0;Provisioning Missions=籌備補給品#Addon:4596:0	軍隊籌備軍需品／籌備補給品	
-a0fe4e08d4	AllaganItemSearch/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	15	translate	P1	Can the item be handed in for 'Supply & Provisioning' at your grand company?	Supply=籌備軍需品#Addon:4572:0;Provisioning=籌備補給品#Addon:4573:0;Grand Company=軍隊#Addon:337:0;Supply Missions=籌備軍需品#Addon:4595:0;Provisioning Missions=籌備補給品#Addon:4596:0	此道具能否在你所屬的軍隊交付「籌備軍需品／籌備補給品」？	
+a0fe4e08d4	AllaganItemSearch/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	15	translate	P1	Can the item be handed in for 'Supply & Provisioning' at your grand company?	Supply=籌備軍需品#Addon:4572:0;Provisioning=籌備補給品#Addon:4573:0;Grand Company=軍隊#Addon:337:0;Supply Missions=籌備軍需品#Addon:4595:0;Provisioning Missions=籌備補給品#Addon:4596:0	此道具能否在所屬軍隊的「籌備軍需品／籌備補給品」中遞交？	
 701a76a881	AllaganItemSearch/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	26	preserve	-	Level: 			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 422d9edaee	AllaganItemSearch/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	27	preserve	-	Exp: 			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 4dc7d3af9c	AllaganItemSearch/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	28	preserve	-	Seals: 	Seals=軍票#Addon:3284:0;Seals=軍票報酬#Addon:4579:0		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
@@ -374,30 +374,30 @@ d94a3d03f3	AllaganItemSearch/ItemRenderers/ItemGilShopSourceRenderer.cs	114	pres
 65cef99105	AllaganItemSearch/ItemRenderers/ItemGilShopSourceRenderer.cs	129	preserve	-	Maps:			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 d0b312ec56	AllaganItemSearch/ItemRenderers/ItemGilShopSourceRenderer.cs	149	preserve	-	(			
 5770350ddb	AllaganItemSearch/ItemRenderers/ItemGilShopSourceRenderer.cs	149	preserve	-	)			
-6fed4848da	AllaganItemSearch/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	16	translate	P1	Glamour Ready Set		幻影套裝	glossary: glamour ready=幻影套裝
-33c952195c	AllaganItemSearch/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	17	translate	P1	Is the item the combined item of a glamour ready item set?		此道具是否為幻影套裝的合併道具？	glossary: glamour ready=幻影套裝
+6fed4848da	AllaganItemSearch/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	16	translate	P1	Glamour Ready Set		可進行套裝幻影化的套裝	glossary: glamour ready=幻影套裝
+33c952195c	AllaganItemSearch/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	17	translate	P1	Is the item the combined item of a glamour ready item set?		此道具是否為可進行套裝幻影化的一組裝備合併後的道具？	glossary: glamour ready=幻影套裝
 d1ce9a076e	AllaganItemSearch/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	26	preserve	-	Set Items:	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 02aca1e121	AllaganItemSearch/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	37	preserve	-				
-65daedb119	AllaganItemSearch/ItemRenderers/ItemGlamourReadySourceRenderer.cs	16	translate	P1	Glamour Ready Set Item	Item=道具#Addon:355:0	幻影套裝道具	glossary: glamour ready=幻影套裝
-af2d675c0d	AllaganItemSearch/ItemRenderers/ItemGlamourReadySourceRenderer.cs	17	translate	P1	Is the item part of a 'Glamour Ready' outfit?		此道具是否屬於「幻影套裝」？	glossary: glamour ready=幻影套裝
+65daedb119	AllaganItemSearch/ItemRenderers/ItemGlamourReadySourceRenderer.cs	16	translate	P1	Glamour Ready Set Item	!Item=道具#Addon:355:0	能夠以套裝形式被幻影化的裝備	glossary: glamour ready=幻影套裝
+af2d675c0d	AllaganItemSearch/ItemRenderers/ItemGlamourReadySourceRenderer.cs	17	translate	P1	Is the item part of a 'Glamour Ready' outfit?		此道具是否為可進行套裝幻影化的一組裝備中的一件？	glossary: glamour ready=幻影套裝
 92fba58589	AllaganItemSearch/ItemRenderers/ItemGlamourReadySourceRenderer.cs	26	preserve	-	Set Items:	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 e69abec560	AllaganItemSearch/ItemRenderers/ItemGlamourReadySourceRenderer.cs	37	preserve	-				
 de36c9d48e	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	32	preserve	-	Not default in any house.			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 0c7d4e772a	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	36	preserve	-	Default in 			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 08ad1093b6	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	58	translate	P1	House Fixture (Door)	Door=房門#Addon:6289:0;HOUSING=房屋建材#Addon:4683:0	房屋建材（房門）	
-5ef2c8d53c	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	60	translate	P1	Can the item be placed in the door fixture slot in houses?		此道具能否設置在房屋的房門建材欄位？	
+5ef2c8d53c	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	60	translate	P1	Can the item be placed in the door fixture slot in houses?		此道具能否放入房屋的房門建材欄位？	
 3db65b041b	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	70	translate	P1	House Fixture (Flooring)	Flooring=地板#Addon:6340:0;HOUSING=房屋建材#Addon:4683:0	房屋建材（地板）	
-339131a218	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	71	translate	P1	Can the item be placed in the floor fixture slot in houses?		此道具能否設置在房屋的地板建材欄位？	
+339131a218	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	71	translate	P1	Can the item be placed in the floor fixture slot in houses?		此道具能否放入房屋的地板建材欄位？	
 a9d41cd2e7	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	80	translate	P1	House Fixture (Lighting)	Lighting=燈光#Addon:6079:0;HOUSING=房屋建材#Addon:4683:0	房屋建材（燈光）	
-5bb305c6a8	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	81	translate	P1	Can the item be placed in the lighting fixture slot in houses?		此道具能否設置在房屋的燈光建材欄位？	
+5bb305c6a8	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	81	translate	P1	Can the item be placed in the lighting fixture slot in houses?		此道具能否放入房屋的燈光建材欄位？	
 de1a269099	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	90	translate	P1	House Fixture (Roof)	Roof=房頂#Addon:6286:0;HOUSING=房屋建材#Addon:4683:0	房屋建材（房頂）	
-a85ce83833	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	91	translate	P1	Can the item be placed in the roof fixture slot in houses?		此道具能否設置在房屋的房頂建材欄位？	
+a85ce83833	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	91	translate	P1	Can the item be placed in the roof fixture slot in houses?		此道具能否放入房屋的房頂建材欄位？	
 f6fd38a04b	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	100	translate	P1	House Fixture (Wallpaper)	HOUSING=房屋建材#Addon:4683:0;Interior Wall=內牆#Addon:6339:0	房屋建材（內牆）	
-91478d78fd	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	101	translate	P1	Can the item be placed in the interior wall fixture slot in houses?	Interior Wall=內牆#Addon:6339:0	此道具能否設置在房屋的內牆建材欄位？	
+91478d78fd	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	101	translate	P1	Can the item be placed in the interior wall fixture slot in houses?	Interior Wall=內牆#Addon:6339:0	此道具能否放入房屋的內牆建材欄位？	
 fea0167a19	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	110	translate	P1	House Fixture (Wall)	HOUSING=房屋建材#Addon:4683:0;Exterior Wall=外牆#Addon:6287:0	房屋建材（外牆）	
-f497513e4e	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	111	translate	P1	Can the item be placed in the exterior wall fixture slot in houses?	Exterior Wall=外牆#Addon:6287:0	此道具能否設置在房屋的外牆建材欄位？	
+f497513e4e	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	111	translate	P1	Can the item be placed in the exterior wall fixture slot in houses?	Exterior Wall=外牆#Addon:6287:0	此道具能否放入房屋的外牆建材欄位？	
 630fa66dbf	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	120	translate	P1	House Fixture (Window)	HOUSING=房屋建材#Addon:4683:0;Window=窗戶#Addon:6288:0	房屋建材（窗戶）	
-3b62fd861d	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	121	translate	P1	Can the item be placed in the window fixture slot in houses?	Window=窗戶#Addon:6288:0	此道具能否設置在房屋的窗戶建材欄位？	
+3b62fd861d	AllaganItemSearch/ItemRenderers/ItemHouseSourceRenderer.cs	121	translate	P1	Can the item be placed in the window fixture slot in houses?	Window=窗戶#Addon:6288:0	此道具能否放入房屋的窗戶建材欄位？	
 c8a30f76fa	AllaganItemSearch/ItemRenderers/ItemMonsterDropSourceRenderer.cs	33	translate	P1	Monster Drop	Monster=魔物#Addon:9632:0	魔物掉落	
 6826dadd41	AllaganItemSearch/ItemRenderers/ItemMonsterDropSourceRenderer.cs	34	preserve	-	Monster Drops	Monster=魔物#Addon:9632:0		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 b187ce8b43	AllaganItemSearch/ItemRenderers/ItemMonsterDropSourceRenderer.cs	35	translate	P1	Is the item dropped from monsters?	Monster=魔物#Addon:9632:0	此道具是否由魔物掉落？	
@@ -444,11 +444,11 @@ d87bf09342	AllaganItemSearch/ItemRenderers/ItemSkybuilderHandInSourceRenderer.cs
 61a6b9642a	AllaganItemSearch/ItemRenderers/ItemSkybuilderHandInSourceRenderer.cs	42	preserve	-	Points: 			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 add11e970c	AllaganItemSearch/ItemRenderers/ItemSkybuilderHandInSourceRenderer.cs	42	preserve	-	/			
 7fd54fe63f	AllaganItemSearch/ItemRenderers/ItemSkybuilderHandInSourceRenderer.cs	42	preserve	-	/			
-3f769cb708	AllaganItemSearch/ItemRenderers/ItemSkybuilderInspectionSourceRenderer.cs	18	translate	P1	Is the item the approved form of a item that must be inspected at the firmament?	The Firmament=蒼天街#PlaceName:3435:0	此道具是否為需在蒼天街檢驗之道具的檢驗後形式？	glossary: approved form=檢驗後形式
+3f769cb708	AllaganItemSearch/ItemRenderers/ItemSkybuilderInspectionSourceRenderer.cs	18	translate	P1	Is the item the approved form of a item that must be inspected at the firmament?	The Firmament=蒼天街#PlaceName:3435:0	此道具是否為在蒼天街通過檢驗後取得的道具？	glossary: approved form=檢驗後形式
 17ab573880	AllaganItemSearch/ItemRenderers/ItemSkybuilderInspectionSourceRenderer.cs	22	preserve	-	Reward: {0}	Reward=報酬#Addon:463:0;Reward=獎勵#Addon:1885:0;Reward=完成獎勵#Addon:1887:0;Reward=獲得道具#Addon:2347:0;Reward=選擇獎勵#Addon:6504:0;Reward=道具報酬#Addon:13777:0;Reward=酬勞#Addon:14442:0		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 0cd2398b01	AllaganItemSearch/ItemRenderers/ItemSkybuilderInspectionSourceRenderer.cs	23	preserve	-	Required: {0}			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 c634d25c17	AllaganItemSearch/ItemRenderers/ItemSkybuilderInspectionSourceRenderer.cs	37	translate	P1	Sky Builder Inspection		蒼天街檢驗	glossary: inspection=檢驗
-b3e98dfa7b	AllaganItemSearch/ItemRenderers/ItemSkybuilderInspectionSourceRenderer.cs	38	translate	P1	Can the item be inspected at the firmament to convert it into the approved form?	The Firmament=蒼天街#PlaceName:3435:0	此道具能否在蒼天街檢驗以轉換為檢驗後形式？	glossary: approved form=檢驗後形式
+b3e98dfa7b	AllaganItemSearch/ItemRenderers/ItemSkybuilderInspectionSourceRenderer.cs	38	translate	P1	Can the item be inspected at the firmament to convert it into the approved form?	The Firmament=蒼天街#PlaceName:3435:0	此道具能否在蒼天街接受檢驗，換成檢驗合格的道具？	glossary: approved form=檢驗後形式
 1d719efd54	AllaganItemSearch/ItemRenderers/ItemSkybuilderInspectionSourceRenderer.cs	44	preserve	-	Item Required: {0}	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 73d459fff3	AllaganItemSearch/ItemRenderers/ItemSkybuilderInspectionSourceRenderer.cs	44	preserve	-	Unknown Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin
 db4bf4d3f3	AllaganItemSearch/ItemRenderers/ItemSkybuilderInspectionSourceRenderer.cs	45	preserve	-	Amount Required: {0}			unreachable: DrawTooltip, DrawTooltipGrouped, GetName and PluralName are never called in this plugin

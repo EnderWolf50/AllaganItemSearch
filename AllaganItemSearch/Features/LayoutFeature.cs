@@ -13,7 +13,7 @@ public class LayoutFeature(IEnumerable<IFormField<Configuration>> settings) : Fe
     ],
     settings)
 {
-    public override string Name { get; } = "Layout";
+    public override string Name { get; } = Loc.T("Layout");
 
-    public override string Description { get; } = "Customize the plugins layout.";
+    public override string Description { get; } = Loc.T("Customize the plugins layout.");
 }

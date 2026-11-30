@@ -13,11 +13,11 @@ public class ItemCompanyLeveSourceRenderer : ItemInfoRenderer<ItemCompanyLeveSou
 
     public override ItemInfoType Type { get; } = ItemInfoType.CompanyLeve;
 
-    public override string SingularName => "Company Leve";
+    public override string SingularName => Loc.T("Company Leve");
 
     public override string PluralName => "Company Leves";
 
-    public override string HelpText => "Is this item obtained from a company leve?";
+    public override string HelpText => Loc.T("Is this item obtained from a company leve?");
 
     public override bool ShouldGroup => true;
 

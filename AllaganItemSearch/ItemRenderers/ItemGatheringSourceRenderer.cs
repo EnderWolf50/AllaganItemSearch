@@ -17,188 +17,188 @@ namespace AllaganItemSearch.ItemRenderers;
 public class ItemMiningSourceRenderer : ItemGatheringSourceRenderer<ItemMiningSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining];
-    public override string HelpText => "Can the item be gathered from a regular mining node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a regular mining node?");
     public ItemMiningSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.Mining)
     {
     }
 
-    public override string SingularName => "Mining";
+    public override string SingularName => Loc.T("Mining");
 }
 
 public class ItemQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemQuarryingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining];
-    public override string HelpText => "Can the item be gathered from a regular quarrying node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a regular quarrying node?");
     public ItemQuarryingSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.Quarrying)
     {
     }
 
-    public override string SingularName => "Quarrying";
+    public override string SingularName => Loc.T("Quarrying");
 }
 
 public class ItemLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemLoggingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany];
-    public override string HelpText => "Can the item be gathered from a regular logging node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a regular logging node?");
     public ItemLoggingSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.Logging)
     {
     }
 
-    public override string SingularName => "Logging";
+    public override string SingularName => Loc.T("Logging");
 }
 
 public class ItemHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemHarvestingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany];
-    public override string HelpText => "Can the item be gathered from a regular harvesting node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a regular harvesting node?");
 
     public ItemHarvestingSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.Harvesting)
     {
     }
 
-    public override string SingularName => "Harvesting";
+    public override string SingularName => Loc.T("Harvesting");
 }
 
 public class ItemHiddenMiningSourceRenderer : ItemGatheringSourceRenderer<ItemHiddenMiningSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining, ItemInfoRenderCategory.HiddenGathering];
-    public override string HelpText => "Can the item be gathered from a hidden mining node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a hidden mining node?");
 
     public ItemHiddenMiningSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.HiddenMining)
     {
     }
 
-    public override string SingularName => "Mining (Hidden)";
+    public override string SingularName => Loc.T("Mining (Hidden)");
 }
 
 public class ItemHiddenQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemHiddenQuarryingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining, ItemInfoRenderCategory.HiddenGathering];
-    public override string HelpText => "Can the item be gathered from a hidden quarrying node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a hidden quarrying node?");
 
     public ItemHiddenQuarryingSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.HiddenQuarrying)
     {
     }
 
-    public override string SingularName => "Quarrying (Hidden)";
+    public override string SingularName => Loc.T("Quarrying (Hidden)");
 }
 
 public class ItemHiddenLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemHiddenLoggingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany, ItemInfoRenderCategory.HiddenGathering];
-    public override string HelpText => "Can the item be gathered from a hidden logging node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a hidden logging node?");
 
     public ItemHiddenLoggingSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.HiddenLogging)
     {
     }
 
-    public override string SingularName => "Logging (Hidden)";
+    public override string SingularName => Loc.T("Logging (Hidden)");
 }
 
 public class ItemHiddenHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemHiddenHarvestingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany, ItemInfoRenderCategory.HiddenGathering];
-    public override string HelpText => "Can the item be gathered from a hidden harvesting node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a hidden harvesting node?");
 
     public ItemHiddenHarvestingSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.HiddenHarvesting)
     {
     }
 
-    public override string SingularName => "Harvesting (Hidden)";
+    public override string SingularName => Loc.T("Harvesting (Hidden)");
 }
 
 public class ItemTimedMiningSourceRenderer : ItemGatheringSourceRenderer<ItemTimedMiningSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining, ItemInfoRenderCategory.TimedGathering];
-    public override string HelpText => "Can the item be gathered from a timed mining node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a timed mining node?");
 
     public ItemTimedMiningSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.TimedMining)
     {
     }
 
-    public override string SingularName => "Mining (Timed)";
+    public override string SingularName => Loc.T("Mining (Timed)");
 }
 
 public class ItemTimedQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemTimedQuarryingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining, ItemInfoRenderCategory.TimedGathering];
-    public override string HelpText => "Can the item be gathered from a timed quarrying node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a timed quarrying node?");
 
     public ItemTimedQuarryingSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.TimedQuarrying)
     {
     }
 
-    public override string SingularName => "Quarrying (Timed)";
+    public override string SingularName => Loc.T("Quarrying (Timed)");
 }
 
 public class ItemTimedLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemTimedLoggingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany, ItemInfoRenderCategory.TimedGathering];
-    public override string HelpText => "Can the item be gathered from a timed logging node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a timed logging node?");
 
     public ItemTimedLoggingSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.TimedLogging)
     {
     }
 
-    public override string SingularName => "Logging (Timed)";
+    public override string SingularName => Loc.T("Logging (Timed)");
 }
 
 public class ItemTimedHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemTimedHarvestingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany, ItemInfoRenderCategory.TimedGathering];
-    public override string HelpText => "Can the item be gathered from a timed harvesting node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a timed harvesting node?");
 
     public ItemTimedHarvestingSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.TimedHarvesting)
     {
     }
 
-    public override string SingularName => "Harvesting (Timed)";
+    public override string SingularName => Loc.T("Harvesting (Timed)");
 }
 
 public class ItemEphemeralMiningSourceRenderer : ItemGatheringSourceRenderer<ItemEphemeralMiningSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining, ItemInfoRenderCategory.EphemeralGathering];
-    public override string HelpText => "Can the item be gathered from a ephemeral mining node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a ephemeral mining node?");
 
     public ItemEphemeralMiningSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.EphemeralMining)
     {
     }
 
-    public override string SingularName => "Mining (Ephemeral)";
+    public override string SingularName => Loc.T("Mining (Ephemeral)");
 }
 
 public class ItemEphemeralQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemEphemeralQuarryingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining, ItemInfoRenderCategory.EphemeralGathering];
-    public override string HelpText => "Can the item be gathered from a ephemeral quarrying node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a ephemeral quarrying node?");
     public ItemEphemeralQuarryingSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.EphemeralQuarrying)
     {
     }
 
-    public override string SingularName => "Quarrying (Ephemeral)";
+    public override string SingularName => Loc.T("Quarrying (Ephemeral)");
 }
 
 public class ItemEphemeralLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemEphemeralLoggingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany, ItemInfoRenderCategory.EphemeralGathering];
-    public override string HelpText => "Can the item be gathered from a ephemeral logging node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a ephemeral logging node?");
     public ItemEphemeralLoggingSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.EphemeralLogging)
     {
     }
 
-    public override string SingularName => "Logging (Ephemeral)";
+    public override string SingularName => Loc.T("Logging (Ephemeral)");
 }
 
 public class ItemEphemeralHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemEphemeralHarvestingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.EphemeralGathering];
-    public override string HelpText => "Can the item be gathered from a ephemeral harvesting node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a ephemeral harvesting node?");
 
     public ItemEphemeralHarvestingSourceRenderer(MapSheet mapSheet, ISeTime seTime) : base(mapSheet, seTime, ItemInfoType.EphemeralHarvesting)
     {
     }
 
-    public override string SingularName => "Harvesting (Ephemeral)";
+    public override string SingularName => Loc.T("Harvesting (Ephemeral)");
 }
 
 public abstract class ItemGatheringSourceRenderer<T> : ItemInfoRenderer<T> where T : ItemGatheringSource

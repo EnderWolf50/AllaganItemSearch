@@ -55,9 +55,9 @@ public class ItemHouseDoorSourceRenderer : ItemHouseSourceRenderer<ItemHouseDoor
     {
     }
 
-    public override string SingularName => "House Fixture (Door)";
+    public override string SingularName => Loc.T("House Fixture (Door)");
 
-    public override string HelpText => "Can the item be placed in the door fixture slot in houses?";
+    public override string HelpText => Loc.T("Can the item be placed in the door fixture slot in houses?");
 }
 
 
@@ -67,8 +67,8 @@ public class ItemHouseFlooringSourceRenderer : ItemHouseSourceRenderer<ItemHouse
     {
     }
 
-    public override string SingularName => "House Fixture (Flooring)";
-    public override string HelpText => "Can the item be placed in the floor fixture slot in houses?";
+    public override string SingularName => Loc.T("House Fixture (Flooring)");
+    public override string HelpText => Loc.T("Can the item be placed in the floor fixture slot in houses?");
 }
 
 public class ItemHouseLightingSourceRenderer : ItemHouseSourceRenderer<ItemHouseLightingSource>
@@ -77,8 +77,8 @@ public class ItemHouseLightingSourceRenderer : ItemHouseSourceRenderer<ItemHouse
     {
     }
 
-    public override string SingularName => "House Fixture (Lighting)";
-    public override string HelpText => "Can the item be placed in the lighting fixture slot in houses?";
+    public override string SingularName => Loc.T("House Fixture (Lighting)");
+    public override string HelpText => Loc.T("Can the item be placed in the lighting fixture slot in houses?");
 }
 
 public class ItemHouseRoofSourceRenderer : ItemHouseSourceRenderer<ItemHouseRoofSource>
@@ -87,8 +87,8 @@ public class ItemHouseRoofSourceRenderer : ItemHouseSourceRenderer<ItemHouseRoof
     {
     }
 
-    public override string SingularName => "House Fixture (Roof)";
-    public override string HelpText => "Can the item be placed in the roof fixture slot in houses?";
+    public override string SingularName => Loc.T("House Fixture (Roof)");
+    public override string HelpText => Loc.T("Can the item be placed in the roof fixture slot in houses?");
 }
 
 public class ItemHouseWallpaperSourceRenderer : ItemHouseSourceRenderer<ItemHouseWallpaperSource>
@@ -97,8 +97,8 @@ public class ItemHouseWallpaperSourceRenderer : ItemHouseSourceRenderer<ItemHous
     {
     }
 
-    public override string SingularName => "House Fixture (Wallpaper)";
-    public override string HelpText => "Can the item be placed in the interior wall fixture slot in houses?";
+    public override string SingularName => Loc.T("House Fixture (Wallpaper)");
+    public override string HelpText => Loc.T("Can the item be placed in the interior wall fixture slot in houses?");
 }
 
 public class ItemHouseWallSourceRenderer : ItemHouseSourceRenderer<ItemHouseWallSource>
@@ -107,8 +107,8 @@ public class ItemHouseWallSourceRenderer : ItemHouseSourceRenderer<ItemHouseWall
     {
     }
 
-    public override string SingularName => "House Fixture (Wall)";
-    public override string HelpText => "Can the item be placed in the exterior wall fixture slot in houses?";
+    public override string SingularName => Loc.T("House Fixture (Wall)");
+    public override string HelpText => Loc.T("Can the item be placed in the exterior wall fixture slot in houses?");
 }
 
 public class ItemHouseWindowSourceRenderer : ItemHouseSourceRenderer<ItemHouseWindowSource>
@@ -117,6 +117,6 @@ public class ItemHouseWindowSourceRenderer : ItemHouseSourceRenderer<ItemHouseWi
     {
     }
 
-    public override string SingularName => "House Fixture (Window)";
-    public override string HelpText => "Can the item be placed in the window fixture slot in houses?";
+    public override string SingularName => Loc.T("House Fixture (Window)");
+    public override string HelpText => Loc.T("Can the item be placed in the window fixture slot in houses?");
 }

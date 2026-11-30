@@ -12,8 +12,8 @@ public class SettingTypeConfiguration
     {
         return settingType switch
         {
-            General => "General",
-            SettingType.Features => "Features",
+            General => Loc.T("General"),
+            SettingType.Features => Loc.T("Features"),
             Mqtt => "MQTT",
             _ => settingType.ToString(),
         };

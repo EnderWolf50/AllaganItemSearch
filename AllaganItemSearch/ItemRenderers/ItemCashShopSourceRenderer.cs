@@ -14,9 +14,9 @@ public class ItemCashShopSourceRenderer : ItemInfoRenderer<ItemCashShopSource>
 {
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.CashShop;
-    public override string SingularName => "Bought on SQ Store(real money)";
+    public override string SingularName => Loc.T("Bought on SQ Store(real money)");
     public override bool ShouldGroup => true;
-    public override string HelpText => "Can the item be purchased through the mogstation?";
+    public override string HelpText => Loc.T("Can the item be purchased through the mogstation?");
 
     public override Action<ItemSource> DrawTooltip => source =>
     {

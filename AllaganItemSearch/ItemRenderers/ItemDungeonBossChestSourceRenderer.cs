@@ -16,9 +16,9 @@ public class ItemDungeonBossChestSourceRenderer : ItemInfoRenderer<ItemDungeonBo
 {
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.DungeonBossChest;
-    public override string SingularName => "Dungeon Boss Chest";
+    public override string SingularName => Loc.T("Dungeon Boss Chest");
     public override string PluralName => "Dungeon Boss Chests";
-    public override string HelpText => "Can the item appear in a dungeon boss chest?";
+    public override string HelpText => Loc.T("Can the item appear in a dungeon boss chest?");
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Duty];
 

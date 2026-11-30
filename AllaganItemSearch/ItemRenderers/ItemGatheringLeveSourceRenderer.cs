@@ -40,11 +40,11 @@ public class ItemGatheringLeveSourceRenderer : ItemInfoRenderer<ItemGatheringLev
 
     public override ItemInfoType Type { get; } = ItemInfoType.GatheringLeve;
 
-    public override string SingularName => "Gathering Leve";
+    public override string SingularName => Loc.T("Gathering Leve");
 
     public override string PluralName => "Gathering Leves";
 
-    public override string HelpText => "Is this item obtained from a gathering leve?";
+    public override string HelpText => Loc.T("Is this item obtained from a gathering leve?");
 
     public override bool ShouldGroup => true;
 

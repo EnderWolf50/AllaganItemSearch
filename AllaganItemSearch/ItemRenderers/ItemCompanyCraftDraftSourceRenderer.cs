@@ -23,9 +23,9 @@ public class ItemCompanyCraftDraftSourceRenderer : ItemInfoRenderer<ItemCompanyC
 
     public override ItemInfoType Type => ItemInfoType.CompanyCraftDraft;
 
-    public override string SingularName => "Company Craft Prototype";
+    public override string SingularName => Loc.T("Company Craft Prototype");
 
-    public override string HelpText => "Is this item used in the creation of a company craft prototype?";
+    public override string HelpText => Loc.T("Is this item used in the creation of a company craft prototype?");
 
     public override bool ShouldGroup => true;
 

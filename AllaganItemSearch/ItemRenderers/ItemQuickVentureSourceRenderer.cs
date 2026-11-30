@@ -16,9 +16,9 @@ public class ItemQuickVentureSourceRenderer : ItemInfoRenderer<ItemQuickVentureS
 {
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.QuickVenture;
-    public override string SingularName => "Quick Venture";
+    public override string SingularName => Loc.T("Quick Venture");
     public override bool ShouldGroup => true;
-    public override string HelpText => "Can the item be returned by retainers from quick ventures?";
+    public override string HelpText => Loc.T("Can the item be returned by retainers from quick ventures?");
     public override Action<ItemSource> DrawTooltip => source =>
     {
         var asSource = this.AsSource(source);

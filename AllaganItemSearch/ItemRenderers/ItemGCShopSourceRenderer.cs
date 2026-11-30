@@ -27,7 +27,7 @@ public class ItemGcShopUseRenderer : ItemGcShopSourceRenderer
         this.itemSheet = itemSheet;
     }
 
-    public override string HelpText => "Can the item be spent at a grand company shop?";
+    public override string HelpText => Loc.T("Can the item be spent at a grand company shop?");
 
     public override Action<List<ItemSource>>? DrawTooltipGrouped => sources =>
     {
@@ -80,9 +80,9 @@ public class ItemGcShopSourceRenderer : ItemInfoRenderer<ItemGCShopSource>
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.GCShop;
-    public override string SingularName => "Grand Company Shop";
+    public override string SingularName => Loc.T("Grand Company Shop");
     public override string PluralName => "Grand Company Shops";
-    public override string HelpText => "Can the item be purchased at your grand company shop?";
+    public override string HelpText => Loc.T("Can the item be purchased at your grand company shop?");
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Shop];
 

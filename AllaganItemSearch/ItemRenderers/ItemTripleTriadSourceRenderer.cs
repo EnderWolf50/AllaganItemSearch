@@ -18,9 +18,9 @@ public class ItemTripleTriadSourceRenderer : ItemInfoRenderer<ItemTripleTriadSou
 
     public override ItemInfoType Type { get; } = ItemInfoType.TripleTriad;
 
-    public override string SingularName => "Triple Triad Card";
+    public override string SingularName => Loc.T("Triple Triad Card");
 
-    public override string HelpText => "Is this item acquired from playing triple triad?";
+    public override string HelpText => Loc.T("Is this item acquired from playing triple triad?");
 
     public override bool ShouldGroup => true;
 

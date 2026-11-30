@@ -15,8 +15,8 @@ public class ItemPvpSeriesSourceRenderer : ItemInfoRenderer<ItemPVPSeriesSource>
 {
     public override RendererType RendererType { get; } = RendererType.Source;
     public override ItemInfoType Type { get; } = ItemInfoType.PVPSeries;
-    public override string SingularName { get; } = "PVP Series";
-    public override string HelpText { get; } = "Is this item rewarded from a PVP series?";
+    public override string SingularName { get; } = Loc.T("PVP Series");
+    public override string HelpText { get; } = Loc.T("Is this item rewarded from a PVP series?");
     public override bool ShouldGroup { get; } = true;
 
     public override Action<ItemSource> DrawTooltip => source =>

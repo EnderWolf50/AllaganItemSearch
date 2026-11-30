@@ -20,8 +20,8 @@ public class ItemDesynthSourceRenderer : ItemSupplementSourceRenderer<ItemDesynt
     {
     }
 
-    public override string SingularName => "Desynthesis";
-    public override string HelpText => "Can the item be obtained via desynthesis?";
+    public override string SingularName => Loc.T("Desynthesis");
+    public override string HelpText => Loc.T("Can the item be obtained via desynthesis?");
 }
 
 public class ItemReductionSourceRenderer : ItemSupplementSourceRenderer<ItemReductionSource>
@@ -30,8 +30,8 @@ public class ItemReductionSourceRenderer : ItemSupplementSourceRenderer<ItemRedu
     {
     }
 
-    public override string SingularName => "Reduction";
-    public override string HelpText => "Can the item be obtained via reduction?";
+    public override string SingularName => Loc.T("Reduction");
+    public override string HelpText => Loc.T("Can the item be obtained via reduction?");
 }
 
 public class ItemLootSourceRenderer : ItemSupplementSourceRenderer<ItemLootSource>
@@ -40,8 +40,8 @@ public class ItemLootSourceRenderer : ItemSupplementSourceRenderer<ItemLootSourc
     {
     }
 
-    public override string SingularName => "Loot";
-    public override string HelpText => "Can the item be obtained from another item(normally a chest/material container/coffer)?";
+    public override string SingularName => Loc.T("Loot");
+    public override string HelpText => Loc.T("Can the item be obtained from another item(normally a chest/material container/coffer)?");
 }
 
 public class ItemGardeningSourceRenderer : ItemSupplementSourceRenderer<ItemGardeningSource>
@@ -50,8 +50,8 @@ public class ItemGardeningSourceRenderer : ItemSupplementSourceRenderer<ItemGard
     {
     }
 
-    public override string SingularName => "Gardening";
-    public override string HelpText => "Can the item be grown via gardening?";
+    public override string SingularName => Loc.T("Gardening");
+    public override string HelpText => Loc.T("Can the item be grown via gardening?");
 }
 public class ItemDesynthUseRenderer : ItemSupplementUseRenderer<ItemDesynthSource>
 {
@@ -59,8 +59,8 @@ public class ItemDesynthUseRenderer : ItemSupplementUseRenderer<ItemDesynthSourc
     {
     }
 
-    public override string SingularName => "Desynthesis";
-    public override string HelpText => "Can the item be desynthesized?";
+    public override string SingularName => Loc.T("Desynthesis");
+    public override string HelpText => Loc.T("Can the item be desynthesized?");
 }
 
 public class ItemReductionUseRenderer : ItemSupplementUseRenderer<ItemReductionSource>
@@ -69,8 +69,8 @@ public class ItemReductionUseRenderer : ItemSupplementUseRenderer<ItemReductionS
     {
     }
 
-    public override string SingularName => "Reduction";
-    public override string HelpText => "Can the item be reduced?";
+    public override string SingularName => Loc.T("Reduction");
+    public override string HelpText => Loc.T("Can the item be reduced?");
 }
 
 public class ItemLootUseRenderer : ItemSupplementUseRenderer<ItemLootSource>
@@ -79,8 +79,8 @@ public class ItemLootUseRenderer : ItemSupplementUseRenderer<ItemLootSource>
     {
     }
 
-    public override string SingularName => "Loot";
-    public override string HelpText => "Does this item contain other items?";
+    public override string SingularName => Loc.T("Loot");
+    public override string HelpText => Loc.T("Does this item contain other items?");
 }
 
 public class ItemGardeningUseRenderer : ItemSupplementUseRenderer<ItemGardeningSource>
@@ -89,8 +89,8 @@ public class ItemGardeningUseRenderer : ItemSupplementUseRenderer<ItemGardeningS
     {
     }
 
-    public override string SingularName => "Gardening";
-    public override string HelpText => "Can the item be used for gardening?";
+    public override string SingularName => Loc.T("Gardening");
+    public override string HelpText => Loc.T("Can the item be used for gardening?");
 }
 
 public class ItemCardPackSourceRenderer : ItemSupplementSourceRenderer<ItemCardPackSource>
@@ -99,8 +99,8 @@ public class ItemCardPackSourceRenderer : ItemSupplementSourceRenderer<ItemCardP
     {
     }
 
-    public override string SingularName => "Card Pack";
-    public override string HelpText => "Can the item be obtained from a card pack?";
+    public override string SingularName => Loc.T("Card Pack");
+    public override string HelpText => Loc.T("Can the item be obtained from a card pack?");
 }
 
 public class ItemCardPackUseRenderer : ItemSupplementUseRenderer<ItemCardPackSource>
@@ -109,8 +109,8 @@ public class ItemCardPackUseRenderer : ItemSupplementUseRenderer<ItemCardPackSou
     {
     }
 
-    public override string SingularName => "Card Pack";
-    public override string HelpText => "Does this item contain cards?";
+    public override string SingularName => Loc.T("Card Pack");
+    public override string HelpText => Loc.T("Does this item contain cards?");
 }
 
 public class ItemCofferSourceRenderer : ItemSupplementSourceRenderer<ItemCofferSource>
@@ -119,8 +119,8 @@ public class ItemCofferSourceRenderer : ItemSupplementSourceRenderer<ItemCofferS
     {
     }
 
-    public override string SingularName => "Coffer";
-    public override string HelpText => "Can the item be obtained from a coffer?";
+    public override string SingularName => Loc.T("Coffer");
+    public override string HelpText => Loc.T("Can the item be obtained from a coffer?");
 }
 
 public class ItemCofferUseRenderer : ItemSupplementUseRenderer<ItemCofferSource>
@@ -129,8 +129,8 @@ public class ItemCofferUseRenderer : ItemSupplementUseRenderer<ItemCofferSource>
     {
     }
 
-    public override string SingularName => "Coffer";
-    public override string HelpText => "Is this an item coffer that contains other items?";
+    public override string SingularName => Loc.T("Coffer");
+    public override string HelpText => Loc.T("Is this an item coffer that contains other items?");
 }
 
 
@@ -142,8 +142,8 @@ public class ItemPalaceOfTheDeadSourceRenderer : ItemSupplementSourceRenderer<It
     {
     }
 
-    public override string SingularName => "Palace of the Dead";
-    public override string HelpText => "Can the item be obtained from a loot item in the Palace of the Dead?";
+    public override string SingularName => Loc.T("Palace of the Dead");
+    public override string HelpText => Loc.T("Can the item be obtained from a loot item in the Palace of the Dead?");
 }
 
 public class ItemPalaceOfTheDeadUseRenderer : ItemSupplementUseRenderer<ItemPalaceOfTheDeadSource>
@@ -154,8 +154,8 @@ public class ItemPalaceOfTheDeadUseRenderer : ItemSupplementUseRenderer<ItemPala
     {
     }
 
-    public override string SingularName => "Palace of the Dead";
-    public override string HelpText => "Is this a loot item obtained in the Palace of the Dead?";
+    public override string SingularName => Loc.T("Palace of the Dead");
+    public override string HelpText => Loc.T("Is this a loot item obtained in the Palace of the Dead?");
 }
 public class ItemHeavenOnHighSourceRenderer : ItemSupplementSourceRenderer<ItemHeavenOnHighSource>
 {
@@ -165,8 +165,8 @@ public class ItemHeavenOnHighSourceRenderer : ItemSupplementSourceRenderer<ItemH
     {
     }
 
-    public override string SingularName => "Heaven on High";
-    public override string HelpText => "Can the item be obtained from a loot item in the Heaven on High?";
+    public override string SingularName => Loc.T("Heaven on High");
+    public override string HelpText => Loc.T("Can the item be obtained from a loot item in the Heaven on High?");
 }
 
 public class ItemHeavenOnHighUseRenderer : ItemSupplementUseRenderer<ItemHeavenOnHighSource>
@@ -177,8 +177,8 @@ public class ItemHeavenOnHighUseRenderer : ItemSupplementUseRenderer<ItemHeavenO
     {
     }
 
-    public override string SingularName => "Heaven on High";
-    public override string HelpText => "Is this a loot item obtained in the Heaven on High?";
+    public override string SingularName => Loc.T("Heaven on High");
+    public override string HelpText => Loc.T("Is this a loot item obtained in the Heaven on High?");
 }
 public class ItemEurekaOrthosSourceRenderer : ItemSupplementSourceRenderer<ItemEurekaOrthosSource>
 {
@@ -188,8 +188,8 @@ public class ItemEurekaOrthosSourceRenderer : ItemSupplementSourceRenderer<ItemE
     {
     }
 
-    public override string SingularName => "Eureka Orthos";
-    public override string HelpText => "Can the item be obtained from a loot item in the Eureka Orthos?";
+    public override string SingularName => Loc.T("Eureka Orthos");
+    public override string HelpText => Loc.T("Can the item be obtained from a loot item in the Eureka Orthos?");
 }
 
 public class ItemEurekaOrthosUseRenderer : ItemSupplementUseRenderer<ItemEurekaOrthosSource>
@@ -200,8 +200,8 @@ public class ItemEurekaOrthosUseRenderer : ItemSupplementUseRenderer<ItemEurekaO
     {
     }
 
-    public override string SingularName => "Eureka Orthos";
-    public override string HelpText => "Is this a loot item obtained in the Eureka Orthos?";
+    public override string SingularName => Loc.T("Eureka Orthos");
+    public override string HelpText => Loc.T("Is this a loot item obtained in the Eureka Orthos?");
 }
 
 public class ItemAnemosSourceRenderer : ItemSupplementSourceRenderer<ItemAnemosSource>
@@ -212,8 +212,8 @@ public class ItemAnemosSourceRenderer : ItemSupplementSourceRenderer<ItemAnemosS
     {
     }
 
-    public override string SingularName => "Eureka Anemos";
-    public override string HelpText => "Can the item be obtained from a loot item in Eureka Anemos?";
+    public override string SingularName => Loc.T("Eureka Anemos");
+    public override string HelpText => Loc.T("Can the item be obtained from a loot item in Eureka Anemos?");
 }
 
 public class ItemAnemosUseRenderer : ItemSupplementUseRenderer<ItemAnemosSource>
@@ -222,8 +222,8 @@ public class ItemAnemosUseRenderer : ItemSupplementUseRenderer<ItemAnemosSource>
     {
     }
 
-    public override string SingularName => "Eureka Anemos";
-    public override string HelpText => "Is this a loot item obtained in the Eureka Anemos?";
+    public override string SingularName => Loc.T("Eureka Anemos");
+    public override string HelpText => Loc.T("Is this a loot item obtained in the Eureka Anemos?");
 }
 public class ItemPagosSourceRenderer : ItemSupplementSourceRenderer<ItemPagosSource>
 {
@@ -233,8 +233,8 @@ public class ItemPagosSourceRenderer : ItemSupplementSourceRenderer<ItemPagosSou
     {
     }
 
-    public override string SingularName => "Eureka Pagos";
-    public override string HelpText => "Can the item be obtained from a loot item in Eureka Pagos?";
+    public override string SingularName => Loc.T("Eureka Pagos");
+    public override string HelpText => Loc.T("Can the item be obtained from a loot item in Eureka Pagos?");
 }
 
 public class ItemPagosUseRenderer : ItemSupplementUseRenderer<ItemPagosSource>
@@ -245,8 +245,8 @@ public class ItemPagosUseRenderer : ItemSupplementUseRenderer<ItemPagosSource>
     {
     }
 
-    public override string SingularName => "Eureka Pagos";
-    public override string HelpText => "Is this a loot item obtained in the Eureka Pagos?";
+    public override string SingularName => Loc.T("Eureka Pagos");
+    public override string HelpText => Loc.T("Is this a loot item obtained in the Eureka Pagos?");
 }
 public class ItemPyrosSourceRenderer : ItemSupplementSourceRenderer<ItemPyrosSource>
 {
@@ -256,8 +256,8 @@ public class ItemPyrosSourceRenderer : ItemSupplementSourceRenderer<ItemPyrosSou
     {
     }
 
-    public override string SingularName => "Eureka Pyros";
-    public override string HelpText => "Can the item be obtained from a loot item in Eureka Pyros?";
+    public override string SingularName => Loc.T("Eureka Pyros");
+    public override string HelpText => Loc.T("Can the item be obtained from a loot item in Eureka Pyros?");
 }
 
 public class ItemPyrosUseRenderer : ItemSupplementUseRenderer<ItemPyrosSource>
@@ -268,8 +268,8 @@ public class ItemPyrosUseRenderer : ItemSupplementUseRenderer<ItemPyrosSource>
     {
     }
 
-    public override string SingularName => "Eureka Pyros";
-    public override string HelpText => "Is this a loot item obtained in the Eureka Pyros?";
+    public override string SingularName => Loc.T("Eureka Pyros");
+    public override string HelpText => Loc.T("Is this a loot item obtained in the Eureka Pyros?");
 }
 
 public class ItemHydatosSourceRenderer : ItemSupplementSourceRenderer<ItemHydatosSource>
@@ -280,8 +280,8 @@ public class ItemHydatosSourceRenderer : ItemSupplementSourceRenderer<ItemHydato
     {
     }
 
-    public override string SingularName => "Eureka Hydatos";
-    public override string HelpText => "Can the item be obtained from a loot item in Eureka Hydatos?";
+    public override string SingularName => Loc.T("Eureka Hydatos");
+    public override string HelpText => Loc.T("Can the item be obtained from a loot item in Eureka Hydatos?");
 }
 
 public class ItemHydatosUseRenderer : ItemSupplementUseRenderer<ItemHydatosSource>
@@ -292,8 +292,8 @@ public class ItemHydatosUseRenderer : ItemSupplementUseRenderer<ItemHydatosSourc
     {
     }
 
-    public override string SingularName => "Eureka Hydatos";
-    public override string HelpText => "Is this a loot item obtained in the Eureka Hydatos?";
+    public override string SingularName => Loc.T("Eureka Hydatos");
+    public override string HelpText => Loc.T("Is this a loot item obtained in the Eureka Hydatos?");
 }
 
 public class ItemBozjaSourceRenderer : ItemSupplementSourceRenderer<ItemBozjaSource>
@@ -302,8 +302,8 @@ public class ItemBozjaSourceRenderer : ItemSupplementSourceRenderer<ItemBozjaSou
     {
     }
 
-    public override string SingularName => "Bozja";
-    public override string HelpText => "Can the item be obtained from a loot item in Bozja?";
+    public override string SingularName => Loc.T("Bozja");
+    public override string HelpText => Loc.T("Can the item be obtained from a loot item in Bozja?");
 }
 
 public class ItemBozjaUseRenderer : ItemSupplementUseRenderer<ItemBozjaSource>
@@ -312,8 +312,8 @@ public class ItemBozjaUseRenderer : ItemSupplementUseRenderer<ItemBozjaSource>
     {
     }
 
-    public override string SingularName => "Bozja";
-    public override string HelpText => "Is this a loot item obtained in the Bozja?";
+    public override string SingularName => Loc.T("Bozja");
+    public override string HelpText => Loc.T("Is this a loot item obtained in the Bozja?");
 }
 public class ItemLogogramSourceRenderer : ItemSupplementSourceRenderer<ItemLogogramSource>
 {
@@ -321,8 +321,8 @@ public class ItemLogogramSourceRenderer : ItemSupplementSourceRenderer<ItemLogog
     {
     }
 
-    public override string SingularName => "Logogram";
-    public override string HelpText => "Can the item be obtained from a logogram?";
+    public override string SingularName => Loc.T("Logogram");
+    public override string HelpText => Loc.T("Can the item be obtained from a logogram?");
 }
 
 public class ItemLogogramUseRenderer : ItemSupplementUseRenderer<ItemLogogramSource>
@@ -331,8 +331,8 @@ public class ItemLogogramUseRenderer : ItemSupplementUseRenderer<ItemLogogramSou
     {
     }
 
-    public override string SingularName => "Logogram";
-    public override string HelpText => "Is this item a logogram?";
+    public override string SingularName => Loc.T("Logogram");
+    public override string HelpText => Loc.T("Is this item a logogram?");
 
     public override Func<ItemSource, int> GetIcon => source =>
     {

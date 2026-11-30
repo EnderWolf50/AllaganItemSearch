@@ -12,9 +12,9 @@ public class ItemCraftLeveSourceRenderer : ItemInfoRenderer<ItemCraftLeveSource>
 {
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.CraftLeve;
-    public override string SingularName => "Craft Leve";
+    public override string SingularName => Loc.T("Craft Leve");
     public override string PluralName => "Craft Leves";
-    public override string HelpText => "Can the item be used in a craft leve?";
+    public override string HelpText => Loc.T("Can the item be used in a craft leve?");
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Leve];
     public override Action<ItemSource> DrawTooltip => source =>

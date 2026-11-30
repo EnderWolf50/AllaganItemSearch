@@ -13,9 +13,9 @@ public class ItemAirshipDropSourceRenderer : ItemInfoRenderer<ItemAirshipDropSou
 {
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.Airship;
-    public override string SingularName => "Airship Exploration";
+    public override string SingularName => Loc.T("Airship Exploration");
     public override bool ShouldGroup => true;
-    public override string HelpText => "Can the item be earned from a airship exploration route?";
+    public override string HelpText => Loc.T("Can the item be earned from a airship exploration route?");
     
     public override Action<List<ItemSource>>? DrawTooltipGrouped => sources =>
     {

@@ -50,4 +50,8 @@
     <ItemGroup>
         <AdditionalFiles Include="stylecop.json"/>
     </ItemGroup>
+
+    <ItemGroup>
+        <EmbeddedResource Include="Localization\zh-TW.json" />
+    </ItemGroup>
 </Project>

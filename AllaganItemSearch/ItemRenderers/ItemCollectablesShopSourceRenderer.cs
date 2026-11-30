@@ -17,7 +17,7 @@ namespace AllaganItemSearch.ItemRenderers;
 public class ItemCollectablesShopUseRenderer : ItemCollectablesShopSourceRenderer
 {
     private readonly ItemSheet _itemSheet;
-    public override string HelpText => "Can the item be spent at a collectables exchange shop?";
+    public override string HelpText => Loc.T("Can the item be spent at a collectables exchange shop?");
     public ItemCollectablesShopUseRenderer(MapSheet mapSheet, ItemSheet itemSheet)
         : base(mapSheet, itemSheet)
     {
@@ -59,9 +59,9 @@ public class ItemCollectablesShopSourceRenderer : ItemInfoRenderer<ItemCollectab
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.CollectablesShop;
-    public override string SingularName => "Collectables Exchange Shop";
+    public override string SingularName => Loc.T("Collectables Exchange Shop");
     public override string PluralName => "Collectables Exchange Shops";
-    public override string HelpText => "Can the item be purchased from a collectables exchange shop?";
+    public override string HelpText => Loc.T("Can the item be purchased from a collectables exchange shop?");
     public override bool ShouldGroup => true;
 
     public override byte MaxColumns => 1;

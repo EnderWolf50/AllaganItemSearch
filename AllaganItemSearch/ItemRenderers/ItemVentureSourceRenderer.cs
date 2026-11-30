@@ -20,8 +20,8 @@ public class ItemWoodlandExplorationVentureSourceRenderer : ItemVentureSourceRen
     {
     }
 
-    public override string SingularName => "Woodland Exploration Venture (Botany)";
-    public override string HelpText => "Can the item be returned by retainers from botany exploration ventures?";
+    public override string SingularName => Loc.T("Woodland Exploration Venture (Botany)");
+    public override string HelpText => Loc.T("Can the item be returned by retainers from botany exploration ventures?");
 }
 public class ItemWatersideExplorationVentureSourceRenderer : ItemVentureSourceRenderer<ItemWatersideExplorationVentureSource>
 {
@@ -30,8 +30,8 @@ public class ItemWatersideExplorationVentureSourceRenderer : ItemVentureSourceRe
     {
     }
 
-    public override string SingularName => "Waterside Exploration Venture (Fishing)";
-    public override string HelpText => "Can the item be returned by retainers from fishing exploration ventures?";
+    public override string SingularName => Loc.T("Waterside Exploration Venture (Fishing)");
+    public override string HelpText => Loc.T("Can the item be returned by retainers from fishing exploration ventures?");
 }
 public class ItemHighlandExplorationVentureSourceRenderer : ItemVentureSourceRenderer<ItemHighlandExplorationVentureSource>
 {
@@ -40,8 +40,8 @@ public class ItemHighlandExplorationVentureSourceRenderer : ItemVentureSourceRen
     {
     }
 
-    public override string SingularName => "Highland Exploration Venture (Mining)";
-    public override string HelpText => "Can the item be returned by retainers from mining exploration ventures?";
+    public override string SingularName => Loc.T("Highland Exploration Venture (Mining)");
+    public override string HelpText => Loc.T("Can the item be returned by retainers from mining exploration ventures?");
 }
 
 public class ItemFieldExplorationVentureSourceRenderer : ItemVentureSourceRenderer<ItemFieldExplorationVentureSource>
@@ -51,8 +51,8 @@ public class ItemFieldExplorationVentureSourceRenderer : ItemVentureSourceRender
     {
     }
 
-    public override string SingularName => "Field Exploration Venture (Combat)";
-    public override string HelpText => "Can the item be returned by retainers from combat exploration ventures?";
+    public override string SingularName => Loc.T("Field Exploration Venture (Combat)");
+    public override string HelpText => Loc.T("Can the item be returned by retainers from combat exploration ventures?");
 }
 
 public class ItemBotanistVentureSourceRenderer : ItemVentureSourceRenderer<ItemBotanistVentureSource>
@@ -62,8 +62,8 @@ public class ItemBotanistVentureSourceRenderer : ItemVentureSourceRenderer<ItemB
     {
     }
 
-    public override string SingularName => "Venture (Botany)";
-    public override string HelpText => "Can the item be returned by retainers from botany ventures?";
+    public override string SingularName => Loc.T("Venture (Botany)");
+    public override string HelpText => Loc.T("Can the item be returned by retainers from botany ventures?");
 }
 public class ItemFishingVentureSourceRenderer : ItemVentureSourceRenderer<ItemFishingVentureSource>
 {
@@ -72,8 +72,8 @@ public class ItemFishingVentureSourceRenderer : ItemVentureSourceRenderer<ItemFi
     {
     }
 
-    public override string SingularName => "Venture (Fishing)";
-    public override string HelpText => "Can the item be returned by retainers from fishing ventures?";
+    public override string SingularName => Loc.T("Venture (Fishing)");
+    public override string HelpText => Loc.T("Can the item be returned by retainers from fishing ventures?");
 }
 public class ItemMiningVentureSourceRenderer : ItemVentureSourceRenderer<ItemMiningVentureSource>
 {
@@ -82,8 +82,8 @@ public class ItemMiningVentureSourceRenderer : ItemVentureSourceRenderer<ItemMin
     {
     }
 
-    public override string SingularName => "Venture (Mining)";
-    public override string HelpText => "Can the item be returned by retainers from mining ventures?";
+    public override string SingularName => Loc.T("Venture (Mining)");
+    public override string HelpText => Loc.T("Can the item be returned by retainers from mining ventures?");
 }
 
 public class ItemHuntingVentureSourceRenderer : ItemVentureSourceRenderer<ItemHuntingVentureSource>
@@ -93,8 +93,8 @@ public class ItemHuntingVentureSourceRenderer : ItemVentureSourceRenderer<ItemHu
     {
     }
 
-    public override string SingularName => "Venture (Combat)";
-    public override string HelpText => "Can the item be returned by retainers from combat ventures?";
+    public override string SingularName => Loc.T("Venture (Combat)");
+    public override string HelpText => Loc.T("Can the item be returned by retainers from combat ventures?");
 }
 
 public abstract class ItemVentureSourceRenderer<T> : ItemInfoRenderer<T> where T : ItemVentureSource

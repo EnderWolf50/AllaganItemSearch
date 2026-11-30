@@ -13,9 +13,9 @@ public class ItemGardeningCrossbreedSourceRenderer : ItemInfoRenderer<ItemGarden
 
     public override ItemInfoType Type { get; } = ItemInfoType.GardeningCrossbreed;
 
-    public override string SingularName { get; } = "Gardening Crossbreed";
+    public override string SingularName { get; } = Loc.T("Gardening Crossbreed");
 
-    public override string HelpText { get; } = "Is this item created by crossbreeding 2 seeds?";
+    public override string HelpText { get; } = Loc.T("Is this item created by crossbreeding 2 seeds?");
 
     public override bool ShouldGroup { get; } = true;
 

@@ -12,9 +12,9 @@ public class ItemBuddySourceRenderer : ItemInfoRenderer<ItemBuddySource>
 {
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.BuddyItem;
-    public override string SingularName => "Used on Chocobo Companion";
+    public override string SingularName => Loc.T("Used on Chocobo Companion");
     public override bool ShouldGroup => false;
-    public override string HelpText => "Can the item be used on your chocobo companion?";
+    public override string HelpText => Loc.T("Can the item be used on your chocobo companion?");
 
     public override Action<ItemSource> DrawTooltip => source =>
     {

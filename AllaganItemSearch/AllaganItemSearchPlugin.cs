@@ -70,6 +70,7 @@ public class AllaganItemSearchPlugin : HostedPlugin
             gameGui,
             keyState)
     {
+        Loc.Init(pluginInterface);
         this.CreateHost();
         this.Start();
     }
@@ -85,6 +86,7 @@ public class AllaganItemSearchPlugin : HostedPlugin
     public override void ConfigureContainer(ContainerBuilder containerBuilder)
     {
         var dataAccess = Assembly.GetExecutingAssembly();
+        containerBuilder.RegisterInstance(System.Reactive.Disposables.Disposable.Create(Loc.Dispose)).As<System.IDisposable>();
 
         containerBuilder.Register(
             s =>

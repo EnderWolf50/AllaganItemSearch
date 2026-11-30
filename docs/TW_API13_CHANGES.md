@@ -9,7 +9,7 @@
 
 ## Changes
 
-None. The branch is the upstream base unchanged apart from these maintenance docs.
+- Traditional Chinese (Taiwan) interface localization: added `AllaganItemSearch/Loc.cs` and the embedded catalog `AllaganItemSearch/Localization/zh-TW.json` (338 entries, `EmbeddedResource` in `AllaganItemSearch.csproj`), recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped the visible strings with `Loc.T`/`Loc.F`: window titles, menus and item tooltip in `Windows/`, the `/asearch` help in `Services/CommandService.cs`, the Allagan Tools chat error in `Services/ATService.cs`, filter names, help and choices in `Services/FilterService.cs` and `Filters/YesNoChoiceFilter.cs`, settings and features in `Settings/` and `Features/`, and each renderer's `SingularName` and `HelpText` in `ItemRenderers/`. `Loc.Init` runs in the plugin constructor before the host is built, and a disposable registered in the container calls `Loc.Dispose` (`HostedPlugin.Dispose` is not virtual). The catalog applies only while Dalamud's language is `tw`; filter names and renderer labels are read when the services are built, so a language switch shows fully after a plugin reload. Hard-coded: `Punchline` and `Description` in `AllaganItemSearch.json`. Renderer `DrawTooltip`, `DrawTooltipGrouped`, `GetName` and `PluralName` text stays English because the plugin never calls them; text drawn by AllaganLib (wizard and configuration widgets) and game data stays as those provide it.
 
 The reference fork's two commits cover version and repository metadata (`4a2c34d` and `ec56178`, two files) and Traditional Chinese interface localization (`ec56178`, 63 files, including both metadata files). The localization includes an embedded catalog, translated manifest text, renderer labels and help, filter-label search using translated names, and ImGui identifiers for translated controls. The reference keeps the base's dependencies, game-sheet access, and Try On implementation. [Reference packaging commit](https://github.com/cycleapple/AllaganItemSearch/commit/4a2c34de323681340edf03cfb48ee87747c5e484) · [Reference localization commit](https://github.com/cycleapple/AllaganItemSearch/commit/ec56178ea99a14a22b87b9706124c83296371341)
 
@@ -39,6 +39,7 @@ Pending in the Taiwan client:
 - Load and reload the plugin. Open it with `/asearch` and search for an item by its Traditional Chinese game-data name.
 - Check that category filters, acquisition and use details, and item links populate correctly from client data.
 - Test Try On and Dressing Mode with equippable items against the client's fitting room.
+- With Dalamud language `tw`, open `/asearch` and check the main window (menus, filter tabs, filter names, help tooltips, item tooltip), the configuration and wizard windows, and the `/asearch` help in the plugin installer show Traditional Chinese; then switch Dalamud to English, reload the plugin, and check they show English.
 
 ## Rebase policy
 

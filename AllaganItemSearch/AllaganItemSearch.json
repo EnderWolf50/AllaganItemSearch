@@ -1,8 +1,8 @@
 {
     "Author": "Critical_Impact",
     "Name": "Allagan Item Search",
-    "Punchline": "Trying to find that item you don't know the name of? Maybe Allagan Item Search can help.",
-    "Description": "Allagan Item Search is a dalamud plugin designed to help you search and filter all the items available in the game.",
+    "Punchline": "想找一件不知道名字的道具嗎？也許 Allagan Item Search 能幫上忙。",
+    "Description": "Allagan Item Search 是一款 Dalamud 插件，用來協助你搜尋並篩選遊戲中所有的道具。",
     "ApplicableVersion": "any",
     "Tags": [
         "search",

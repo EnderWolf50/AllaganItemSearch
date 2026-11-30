@@ -18,7 +18,7 @@ public class ItemCalamitySalvagerShopUseRenderer : ItemCalamitySalvagerShopSourc
 {
     private readonly ItemSheet itemSheet;
 
-    public override string HelpText => "Can the item be spent at the calamity salvager?";
+    public override string HelpText => Loc.T("Can the item be spent at the calamity salvager?");
 
     public ItemCalamitySalvagerShopUseRenderer(ImGuiService imGuiService, MapSheet mapSheet, ItemSheet itemSheet) : base(imGuiService, mapSheet, itemSheet)
     {
@@ -44,10 +44,10 @@ public class ItemCalamitySalvagerShopSourceRenderer : ItemInfoRenderer<ItemCalam
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Shop];
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.CalamitySalvagerShop;
-    public override string SingularName => "Calamity Salvager";
+    public override string SingularName => Loc.T("Calamity Salvager");
     public override string PluralName => "Calamity Salvagers";
     public override bool ShouldGroup => true;
-    public override string HelpText => "Can the item be purchased from the Calamity Salvager?";
+    public override string HelpText => Loc.T("Can the item be purchased from the Calamity Salvager?");
 
     public override byte MaxColumns => 1;
 

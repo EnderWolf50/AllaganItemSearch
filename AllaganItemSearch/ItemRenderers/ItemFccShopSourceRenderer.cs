@@ -15,7 +15,7 @@ namespace AllaganItemSearch.ItemRenderers;
 public class ItemFccShopUseRenderer : ItemFccShopSourceRenderer
 {
     private readonly ItemSheet _itemSheet;
-    public override string HelpText => "Can the item be spent at a free company shop?";
+    public override string HelpText => Loc.T("Can the item be spent at a free company shop?");
     public ItemFccShopUseRenderer(MapSheet mapSheet) : base(mapSheet)
     {
     }
@@ -65,9 +65,9 @@ public class ItemFccShopSourceRenderer : ItemInfoRenderer<ItemFccShopSource>
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.FCShop;
-    public override string SingularName => "Free Company Shop";
+    public override string SingularName => Loc.T("Free Company Shop");
     public override string PluralName => "Free Company Shops";
-    public override string HelpText => "Can the item be purchased from a free company shop?";
+    public override string HelpText => Loc.T("Can the item be purchased from a free company shop?");
     public override bool ShouldGroup => true;
 
     public override byte MaxColumns => 1;

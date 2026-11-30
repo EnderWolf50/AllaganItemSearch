@@ -13,8 +13,8 @@ public class ItemGlamourReadySetItemSourceRenderer : ItemInfoRenderer<ItemGlamou
 {
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.GlamourReadySetItem;
-    public override string SingularName => "Glamour Ready Set Item";
-    public override string HelpText => "Is the item part of a 'Glamour Ready' outfit?";
+    public override string SingularName => Loc.T("Glamour Ready Set Item");
+    public override string HelpText => Loc.T("Is the item part of a 'Glamour Ready' outfit?");
 
     public override bool ShouldGroup => true;
 

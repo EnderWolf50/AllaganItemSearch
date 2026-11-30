@@ -41,9 +41,9 @@ public class ItemQuestSourceRenderer : ItemInfoRenderer<ItemQuestSource>
 
     public override ItemInfoType Type { get; } = ItemInfoType.Quest;
 
-    public override string SingularName { get; } = "Quest";
+    public override string SingularName { get; } = Loc.T("Quest");
 
-    public override string HelpText { get; } = "Does this item come from a quest?";
+    public override string HelpText { get; } = Loc.T("Does this item come from a quest?");
 
     public override bool ShouldGroup { get; } = true;
 

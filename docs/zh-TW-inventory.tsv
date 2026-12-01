@@ -679,8 +679,9 @@ ef8389a619	AllaganItemSearch/Settings/MainWindowHotKeySetting.cs	28	preserve	-	M
 1dac4de91d	AllaganItemSearch/Settings/MainWindowHotKeySetting.cs	32	translate	P1	The hotkey to open the main window		開啟主視窗的快速鍵	
 aeda4a9ef0	AllaganItemSearch/Settings/MainWindowHotKeySetting.cs	34	preserve	-	1.0.0.5			
 4f98aff7e0	AllaganItemSearch/Settings/SettingTypeConfiguration.cs	15	translate	P1	General		一般	
-2b19507a77	AllaganItemSearch/Settings/SettingTypeConfiguration.cs	16	translate	P1	Features		功能	
-ec11ec2590	AllaganItemSearch/Settings/SettingTypeConfiguration.cs	17	preserve	-	MQTT			MQTT protocol name
+7a126bece4	AllaganItemSearch/Settings/SettingTypeConfiguration.cs	16	translate	P1	Layout	!Layout=選擇佈局#Addon:5798:0;Layout=佈局#Addon:5807:0;!Layout=規劃#Addon:6237:0	佈局	
+2b19507a77	AllaganItemSearch/Settings/SettingTypeConfiguration.cs	17	translate	P1	Features		功能	
+ec11ec2590	AllaganItemSearch/Settings/SettingTypeConfiguration.cs	18	preserve	-	MQTT			MQTT protocol name
 60121783fc	AllaganItemSearch/Windows/ConfigWindow.cs	40	translate	P0	Allagan Item Search - Configuration	!Item Search=道具搜尋#Addon:1470:0	Allagan Item Search - 設定	
 4560cb1c63	AllaganItemSearch/Windows/ConfigWindow.cs	78	translate	P1	File		檔案	
 7f01cd3d67	AllaganItemSearch/Windows/ConfigWindow.cs	80	translate	P1	Main Window		主視窗	

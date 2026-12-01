@@ -410,12 +410,12 @@ public class MainWindow : ExtendedWindow
 
                     if (item.EquipRace != CharacterRace.Any && item.EquipRace != CharacterRace.None)
                     {
-                        ImGui.TextUnformatted(Loc.F("Only equippable by {0}", item.EquipRace));
+                        ImGui.TextUnformatted(Loc.F("Only equippable by {0}", RaceName(item.EquipRace)));
                     }
 
                     if (item.EquippableByGender != CharacterSex.Both && item.EquippableByGender != CharacterSex.NotApplicable)
                     {
-                        ImGui.TextUnformatted(Loc.F("Only equippable by {0}", item.EquippableByGender.ToString()));
+                        ImGui.TextUnformatted(Loc.F("Only equippable by {0}", SexName(item.EquippableByGender)));
                     }
 
                     if (item.Base.CanBeHq)
@@ -665,4 +665,25 @@ public class MainWindow : ExtendedWindow
             }
         }
     }
+
+    // Display names for the race and sex holes; any other value, and every value outside tw, stays the enum name.
+    private static string RaceName(CharacterRace race) => race switch
+    {
+        CharacterRace.Hyur => Loc.T("Hyur"),
+        CharacterRace.Elezen => Loc.T("Elezen"),
+        CharacterRace.Lalafell => Loc.T("Lalafell"),
+        CharacterRace.Miqote => Loc.T("Miqote"),
+        CharacterRace.Roegadyn => Loc.T("Roegadyn"),
+        CharacterRace.AuRa => Loc.T("AuRa"),
+        CharacterRace.Hrothgar => Loc.T("Hrothgar"),
+        CharacterRace.Viera => Loc.T("Viera"),
+        _ => race.ToString(),
+    };
+
+    private static string SexName(CharacterSex sex) => sex switch
+    {
+        CharacterSex.Male => Loc.T("Male"),
+        CharacterSex.Female => Loc.T("Female"),
+        _ => sex.ToString(),
+    };
 }

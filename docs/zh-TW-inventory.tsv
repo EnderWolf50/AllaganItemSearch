@@ -781,6 +781,16 @@ d6f100ceca	AllaganItemSearch/Windows/MainWindow.cs	642	translate	P1	When searchi
 c2800bac83	AllaganItemSearch/Windows/MainWindow.cs	645	translate	P1	!, for inequality comparisons		!，不等於比較	
 c5407bd9ee	AllaganItemSearch/Windows/MainWindow.cs	646	translate	P1	||, search multiple expressions using OR	Search=搜尋#Addon:1942:0	||，以 OR 搜尋多個運算式	
 94c3955a50	AllaganItemSearch/Windows/MainWindow.cs	647	translate	P1	&&, search multiple expressions using AND	Search=搜尋#Addon:1942:0	&&，以 AND 搜尋多個運算式	
+648f81d37e	AllaganItemSearch/Windows/MainWindow.cs	672	translate	P1	Hyur	Hyur=人族#Race:1:0	人族	
+e89c4dcfe8	AllaganItemSearch/Windows/MainWindow.cs	673	translate	P1	Elezen	Elezen=精靈族#Race:2:0	精靈族	
+5275a23605	AllaganItemSearch/Windows/MainWindow.cs	674	translate	P1	Lalafell	Lalafell=拉拉菲爾族#Race:3:0	拉拉菲爾族	
+3c9f797cd2	AllaganItemSearch/Windows/MainWindow.cs	675	translate	P1	Miqote	Miqo'te=貓魅族#Race:4:0	貓魅族	
+4a53c951a0	AllaganItemSearch/Windows/MainWindow.cs	676	translate	P1	Roegadyn	Roegadyn=魯加族#Race:5:0	魯加族	
+d3742dd9cd	AllaganItemSearch/Windows/MainWindow.cs	677	translate	P1	AuRa	Au Ra=敖龍族#Race:6:0	敖龍族	
+747f7b71b1	AllaganItemSearch/Windows/MainWindow.cs	678	translate	P1	Hrothgar	Hrothgar=硌獅族#Race:7:0	硌獅族	
+6961771983	AllaganItemSearch/Windows/MainWindow.cs	679	translate	P1	Viera	Viera=維艾拉族#Race:8:0	維艾拉族	
+30b32b2afe	AllaganItemSearch/Windows/MainWindow.cs	685	translate	P1	Male	Male=男性#Addon:15608:0	男性	
+57a5f7fad4	AllaganItemSearch/Windows/MainWindow.cs	686	translate	P1	Female	Female=女性#Addon:15609:0	女性	
 9353f29c8a	AllaganItemSearch/Windows/WizardWindow.cs	22	translate	P0	Allagan Item Search - Wizard	!Item Search=道具搜尋#Addon:1470:0	Allagan Item Search - 設定精靈	
 c5b91ac51f	AllaganItemSearchMock/MockTryOnService.cs	22	preserve	-	Tried to try on 	Try On=試穿#Addon:2426:0		AllaganItemSearchMock dev harness, not shipped
 a0dffa6876	AllaganItemSearchMock/MockTryOnService.cs	27	preserve	-	Opened fitting room	Opened=收件箱#Addon:423:0;Fitting Room=試穿室#Addon:2420:0		AllaganItemSearchMock dev harness, not shipped

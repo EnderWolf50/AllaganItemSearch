@@ -9,6 +9,7 @@
 
 ## Changes
 
+- Use the localized setting-category names in the configuration sidebar and retain a stable identifier for each category.
 - Traditional Chinese (Taiwan) interface localization: added `AllaganItemSearch/Loc.cs` and the embedded catalog `AllaganItemSearch/Localization/zh-TW.json` (338 entries, `EmbeddedResource` in `AllaganItemSearch.csproj`), recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped the visible strings with `Loc.T`/`Loc.F`: window titles, menus and item tooltip in `Windows/`, the `/asearch` help in `Services/CommandService.cs`, the Allagan Tools chat error in `Services/ATService.cs`, filter names, help and choices in `Services/FilterService.cs` and `Filters/YesNoChoiceFilter.cs`, settings and features in `Settings/` and `Features/`, and each renderer's `SingularName` and `HelpText` in `ItemRenderers/`. `Loc.Init` runs in the plugin constructor before the host is built, and a disposable registered in the container calls `Loc.Dispose` (`HostedPlugin.Dispose` is not virtual). The catalog applies only while Dalamud's language is `tw`; filter names and renderer labels are read when the services are built, so a language switch shows fully after a plugin reload. Hard-coded: `Punchline` and `Description` in `AllaganItemSearch.json`. Renderer `DrawTooltip`, `DrawTooltipGrouped`, `GetName` and `PluralName` text stays English because the plugin never calls them; text drawn by AllaganLib (wizard and configuration widgets) and game data stays as those provide it.
 - `AllaganItemSearch/AllaganItemSearchPlugin.cs`: `ConfigureServices` no longer adds `MediatorService` as a hosted service, from upstream `fad1ae3` (2.0.1, 2026-02-07, after the base), that line only. DalaMock 3.0.1 already registers it through `AsImplementedInterfaces()` when `UseMediatorService` is set, so the host started the same instance twice; only the second run's stopping token was cancelled on stop, and the first loop then waited on the disposed semaphore and logged `BackgroundService failed: Cannot access a disposed object` and a fatal `StopHost` on every unload.
 
@@ -41,6 +42,8 @@ Pending in the Taiwan client:
 - Check that category filters, acquisition and use details, and item links populate correctly from client data.
 - Test Try On and Dressing Mode with equippable items against the client's fitting room.
 - With Dalamud language `tw`, open `/asearch` and check the main window (menus, filter tabs, filter names, help tooltips, item tooltip), the configuration and wizard windows, and the `/asearch` help in the plugin installer show Traditional Chinese; then switch Dalamud to English, reload the plugin, and check they show English.
+
+- Pending in game: Open the configuration window in tw and check General and Features in the sidebar. Switch to English and check both categories again.
 
 ## Rebase policy
 

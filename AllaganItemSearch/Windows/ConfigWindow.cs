@@ -130,7 +130,8 @@ public class ConfigWindow : ExtendedWindow
                 ImGui.Separator();
                 foreach (var group in this.settings)
                 {
-                    if (ImGui.Selectable(group.Key.ToString(), group.Key == this.currentSettingType))
+                    var label = SettingTypeConfiguration.GetFormattedName(group.Key);
+                    if (ImGui.Selectable(label + "###" + group.Key, group.Key == this.currentSettingType))
                     {
                         this.currentSettingType = group.Key;
                     }

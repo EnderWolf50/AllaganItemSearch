@@ -693,6 +693,7 @@ e07e62fbe4	AllaganItemSearch/Windows/ConfigWindow.cs	103	translate	P1	Wizard		�
 aab6dbbc77	AllaganItemSearch/Windows/ConfigWindow.cs	107	translate	P1	Configure New Features		設定新功能	
 9e2c0cd919	AllaganItemSearch/Windows/ConfigWindow.cs	114	translate	P1	Reconfigure All Features		重新設定所有功能	
 5b009d2bae	AllaganItemSearch/Windows/ConfigWindow.cs	129	translate	P1	Configuration		設定	
+859a96c02f	AllaganItemSearch/Windows/ConfigWindow.cs	134	internal-id	-				
 753ed33491	AllaganItemSearch/Windows/MainWindow.cs	74	preserve	-	Allagan Item Search##AllaganItemSearch	Item Search=道具搜尋#Addon:1470:0		plugin name window title
 b06dd569da	AllaganItemSearch/Windows/MainWindow.cs	91	internal-id	-	search			filter key
 dcdd09744b	AllaganItemSearch/Windows/MainWindow.cs	91	translate	P1	Filter Search:	Search=搜尋#Addon:1942:0	篩選器搜尋：	

@@ -212,7 +212,6 @@ public class AllaganItemSearchPlugin : HostedPlugin
         serviceCollection.AddHostedService(p => p.GetRequiredService<WindowService>());
         serviceCollection.AddHostedService(p => p.GetRequiredService<CommandService>());
         serviceCollection.AddHostedService(p => p.GetRequiredService<InstallerWindowService>());
-        serviceCollection.AddHostedService(p => p.GetRequiredService<MediatorService>());
         serviceCollection.AddHostedService(p => p.GetRequiredService<LaunchButtonService>());
         serviceCollection.AddHostedService(p => p.GetRequiredService<ConfigurationLoaderService>());
         serviceCollection.AddHostedService(p => p.GetRequiredService<AutoSaveService>());
